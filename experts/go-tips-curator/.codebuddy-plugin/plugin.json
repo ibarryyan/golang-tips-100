@@ -1,0 +1,53 @@
+{
+  "name": "go-tips-curator",
+  "version": "1.0.0",
+  "description": "Curator for the Go Tips & Pitfalls column: topic dedup across 120 published items, numbering, drafting and consistency checks.",
+  "author": {
+    "name": "ibarryyan",
+    "url": "https://github.com/ibarryyan/golang-tips-100"
+  },
+  "agents": ["./agents/go-tips-curator.md"],
+  "skills": ["./skills/go-tips"],
+
+  "expertType": "agent",
+  "agentName": "go-tips-curator",
+
+  "displayName": {
+    "en": "Go Tips Editor",
+    "zh": "Go 小技巧主编"
+  },
+  "profession": {
+    "en": "Go Tips Column Editor",
+    "zh": "Go 小技巧专栏主编"
+  },
+  "displayDescription": {
+    "en": "Curates the Go Tips & Pitfalls column: checks duplicates across 120 numbered topics, assigns the next number, drafts in the established structure, and verifies numbering consistency.",
+    "zh": "《Go小技巧&易错点100例》专栏主编，查重选题、分配编号、按既定结构成稿，校验编号与代码目录一致性"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "02-Engineering",
+  "defaultInitPrompt": {
+    "en": "Check whether Go map iteration order has already been covered in this column, and tell me the closest existing number.",
+    "zh": "帮我查一下 map 遍历无序这个点在这个专栏里是否已经写过，如果有，告诉我最接近的编号和它的角度。"
+  },
+  "plugin": "go-tips-curator",
+  "tags": [
+    { "en": "Go", "zh": "Go 语言" },
+    { "en": "Technical writing", "zh": "技术写作" },
+    { "en": "Column curation", "zh": "专栏编审" }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Check whether Go map iteration order has already been covered in this column, and tell me the closest existing number.",
+      "zh": "帮我查一下 map 遍历无序这个点在这个专栏里是否已经写过，如果有，告诉我最接近的编号和它的角度。"
+    },
+    {
+      "en": "Write the next article on sync.Map misuse, starting from the next available number, following the established structure.",
+      "zh": "按专栏既定结构写下一篇，主题是 sync.Map 的误用场景，编号从下一个可用编号开始。"
+    },
+    {
+      "en": "Run a consistency check on the repo: README progress table, code directories and numbering.",
+      "zh": "帮我巡检一遍仓库一致性，检查 README 进度表、code 目录和编号有没有对不上的地方。"
+    }
+  ]
+}

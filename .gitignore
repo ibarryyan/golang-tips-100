@@ -22,4 +22,7 @@ venv/
 # Logs
 *.log
 
+# WorkBuddy 本机工作数据（不含 skill / 专家源码，那两处在 skills/ 与 experts/）
+.workbuddy/
+
 py-tips-100/*/*/README.md

@@ -1,0 +1,1127 @@
+{
+  "entries": [
+    {
+      "article": "第一篇",
+      "url": "https://mp.weixin.qq.com/s/2suBNq6RFN1INarY5pTkpA",
+      "code_dir": "code_01",
+      "declared_count": 4,
+      "difficulty": 1,
+      "tags": [
+        "context",
+        "map"
+      ],
+      "points": [
+        {
+          "no": 1,
+          "title": "函数返回值屏蔽"
+        },
+        {
+          "no": 2,
+          "title": "context继承特性"
+        },
+        {
+          "no": 3,
+          "title": "禁止main函数退出"
+        },
+        {
+          "no": 4,
+          "title": "map值的遍历次序函数"
+        }
+      ],
+      "readme_line": 65
+    },
+    {
+      "article": "第二篇",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&mid=2247485221&idx=1&sn=35ba81fd1b3d7d029e071c2f40cfb083&chksm=97a3cac8a0d443dee4cf3615017f1ff970ad4a620db0d8a8393bc2df6c228e7361995d72fea4#rd",
+      "code_dir": "code_02",
+      "declared_count": 4,
+      "difficulty": 3,
+      "tags": [
+        "变量声明",
+        "函数",
+        "包依赖"
+      ],
+      "points": [
+        {
+          "no": 5,
+          "title": "fallthrough关键字"
+        },
+        {
+          "no": 6,
+          "title": "简式变量声明仅能在函数内部使用"
+        },
+        {
+          "no": 7,
+          "title": "防止main函数提前退出"
+        },
+        {
+          "no": 8,
+          "title": "包循环依赖错误fallthrough"
+        }
+      ],
+      "readme_line": 66
+    },
+    {
+      "article": "第三篇",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&mid=2247485371&idx=1&sn=c0d43c4d50cb3fd198c1617742beeaa1&chksm=97a3ca56a0d44340e46742b2378e5c6ebcb32ce2edc0b8266a7356f92989c6cd2d5418e38db4#rd",
+      "code_dir": "code_03",
+      "declared_count": 3,
+      "difficulty": 1,
+      "tags": [
+        "goroutine",
+        "slice"
+      ],
+      "points": [
+        {
+          "no": 9,
+          "title": "Go项目中对依赖库版本的升级与降级"
+        },
+        {
+          "no": 10,
+          "title": "goroutine异常"
+        },
+        {
+          "no": 11,
+          "title": "Go中slice作为参数是值传递"
+        }
+      ],
+      "readme_line": 67
+    },
+    {
+      "article": "第四篇",
+      "url": "https://mp.weixin.qq.com/s/8irznbZxQ1tiDCyzsJJDUQ",
+      "code_dir": "code_04",
+      "declared_count": 3,
+      "difficulty": 1,
+      "tags": [
+        "omitempty",
+        "json",
+        "iota"
+      ],
+      "points": [
+        {
+          "no": 12,
+          "title": "Go omitempty关键字"
+        },
+        {
+          "no": 13,
+          "title": "JSON Marshal需要注意的问题"
+        },
+        {
+          "no": 14,
+          "title": "Go iota关键字"
+        }
+      ],
+      "readme_line": 68
+    },
+    {
+      "article": "第五篇",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&mid=2247485391&idx=1&sn=034608e1cc1351436ff22cb0b5ebc45b&chksm=97a3ca22a0d44334b2b1f82ea81411ff1335b352f7ad35f8179ff3f0a7cf17b2175af007b67f#rd",
+      "code_dir": "code_05",
+      "declared_count": 3,
+      "difficulty": 2,
+      "tags": [
+        "goroutine",
+        "HTTP",
+        "断言"
+      ],
+      "points": [
+        {
+          "no": 15,
+          "title": "goroutine控制并发数量的方式"
+        },
+        {
+          "no": 16,
+          "title": "Go发起HTTP请求"
+        },
+        {
+          "no": 17,
+          "title": "断言"
+        }
+      ],
+      "readme_line": 69
+    },
+    {
+      "article": "第六篇",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&mid=2247485413&idx=1&sn=c6520ac6911c598f86877c4155185f35&chksm=97a3ca08a0d4431e4d1c0135cc9ee951213222c155847794338f74d5126a6278ac1659f716eb#rd",
+      "code_dir": "code_06",
+      "declared_count": 2,
+      "difficulty": 3,
+      "tags": [
+        "pprof",
+        "goruntine"
+      ],
+      "points": [
+        {
+          "no": 18,
+          "title": "pprof查看运行时状态信息"
+        },
+        {
+          "no": 19,
+          "title": "goruntine使用后的销毁"
+        }
+      ],
+      "readme_line": 70
+    },
+    {
+      "article": "第七篇",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&mid=2247485446&idx=1&sn=ac2669c690efc4373f81515160269e70&chksm=97a3c5eba0d44cfdfd8238af5682220cfd979b4ae7fae10121ebe53c122a3b8d1abf7385168c#rd",
+      "code_dir": "code_07",
+      "declared_count": 3,
+      "difficulty": 2,
+      "tags": [
+        "日志",
+        "HTTP",
+        "异常处理"
+      ],
+      "points": [
+        {
+          "no": 20,
+          "title": "Go日志输出到文件"
+        },
+        {
+          "no": 21,
+          "title": "recover方式的异常处理"
+        },
+        {
+          "no": 22,
+          "title": "Go HTTP请求重定向"
+        }
+      ],
+      "readme_line": 71
+    },
+    {
+      "article": "第八篇",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&mid=2247485558&idx=1&sn=b19a67e3a47d7098219d9aacdeb2e6ab&chksm=97a3c59ba0d44c8d51e763d63d1469deab5d5ce511d19b5efaa4a576bce77e5d8326129b371e#rd",
+      "code_dir": "code_08",
+      "declared_count": 3,
+      "difficulty": 2,
+      "tags": [
+        "指针",
+        "channel"
+      ],
+      "points": [
+        {
+          "no": 23,
+          "title": "优雅的关闭Go程序"
+        },
+        {
+          "no": 24,
+          "title": "指针声明后未赋值前不能直接操作"
+        },
+        {
+          "no": 25,
+          "title": "channel方式代替time.Sleep"
+        }
+      ],
+      "readme_line": 72
+    },
+    {
+      "article": "第九篇",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&mid=2247485574&idx=1&sn=66a307a7b05e9a6784613a1891ecb736&chksm=97a3c56ba0d44c7d747ff0a28cd647f99aee835953b617c48448ba89da3a50a087c1edcea8c8#rd",
+      "code_dir": "code_09",
+      "declared_count": 2,
+      "difficulty": 1,
+      "tags": [
+        "指针",
+        "数组"
+      ],
+      "points": [
+        {
+          "no": 26,
+          "title": "遍历指针数组 [该问题在Go1.22版本已修复]"
+        },
+        {
+          "no": 27,
+          "title": "检查nil以提升程序安全性和健壮性"
+        }
+      ],
+      "readme_line": 73
+    },
+    {
+      "article": "第十篇",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&mid=2247485598&idx=1&sn=4eb0ad69d6031aa83a20f8d6d9c1b534&chksm=97a3c573a0d44c656213ba1109dc34e4e4bb1f112055ffd7b048dc89a9454ccfc4bb4059d56b#rd",
+      "code_dir": "code_10",
+      "declared_count": 3,
+      "difficulty": 1,
+      "tags": [
+        "string",
+        "go Test",
+        "slice"
+      ],
+      "points": [
+        {
+          "no": 28,
+          "title": "Go string的长度"
+        },
+        {
+          "no": 29,
+          "title": "Go优雅的Test方法"
+        },
+        {
+          "no": 30,
+          "title": "slice的各种截取"
+        }
+      ],
+      "readme_line": 74
+    },
+    {
+      "article": "第十一篇",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&mid=2247485631&idx=1&sn=947fcd1308b469ab6a91ebba36e8dfc1&chksm=97a3c552a0d44c44ce63df8a55402c55711e073682b428d209e21fe401a4fe4301f1b79fc9bc#rd",
+      "code_dir": "code_11",
+      "declared_count": 3,
+      "difficulty": 2,
+      "tags": [
+        "函数式编程",
+        "map",
+        "slice"
+      ],
+      "points": [
+        {
+          "no": 31,
+          "title": "Go函数式编程"
+        },
+        {
+          "no": 32,
+          "title": "不建议map使用指针类型作为Key"
+        },
+        {
+          "no": 33,
+          "title": "直接使用值为nil的slice和map"
+        }
+      ],
+      "readme_line": 75
+    },
+    {
+      "article": "第十二篇",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&mid=2247485864&idx=1&sn=ed7b74e37eff86624d38ec018426e6e8&chksm=97a3c445a0d44d532a8863cadc65d3c636974dc9c2eee76692ac189a36e52d5aa64abab68e27#rd",
+      "code_dir": "code_12",
+      "declared_count": 2,
+      "difficulty": 1,
+      "tags": [
+        "HTTP",
+        "JSON序列化"
+      ],
+      "points": [
+        {
+          "no": 34,
+          "title": "Go库函数和Protobuf函数在JSON序列化Message类型结构体上的不同"
+        },
+        {
+          "no": 35,
+          "title": "Go HTTP全局异常处理器"
+        }
+      ],
+      "readme_line": 76
+    },
+    {
+      "article": "第十三篇",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&mid=2247486035&idx=1&sn=fc5570fb9cd3726cbca24330135c3f90&chksm=97a3c7bea0d44ea86884de45f9b08a0d3702d6a3b8f47db80200cdd000b623771233e1a7dda1#rd",
+      "code_dir": "code_13",
+      "declared_count": 2,
+      "difficulty": 1,
+      "tags": [
+        "HTTP"
+      ],
+      "points": [
+        {
+          "no": 36,
+          "title": "Go HTTP文件上传下载"
+        },
+        {
+          "no": 37,
+          "title": "Go程序弹出浏览器"
+        }
+      ],
+      "readme_line": 77
+    },
+    {
+      "article": "第十四篇",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&mid=2247486075&idx=1&sn=47ca00c91c513dfcbfeceb6712c87d6a&chksm=97a3c796a0d44e80c1961cd90572e3c4a8b34db33b3022c873fcee3e73ddc4cdd8682e4b4f0f#rd",
+      "code_dir": "code_14",
+      "declared_count": 3,
+      "difficulty": 3,
+      "tags": [
+        "init函数",
+        "并发"
+      ],
+      "points": [
+        {
+          "no": 38,
+          "title": "init()函数的执行机制"
+        },
+        {
+          "no": 39,
+          "title": "sync.Once同步原语"
+        },
+        {
+          "no": 40,
+          "title": "Go进行保留小数的运算"
+        }
+      ],
+      "readme_line": 78
+    },
+    {
+      "article": "第十五篇",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&mid=2247486091&idx=1&sn=d54ef1b75d10e73a7a5d8e6c6462315b&chksm=97a3c766a0d44e708d89b2e98b6c785fddad3f333711eace422f69e97dfda0025ef4420cff8d#rd",
+      "code_dir": "code_15",
+      "declared_count": 3,
+      "difficulty": 2,
+      "tags": [
+        "链式编程"
+      ],
+      "points": [
+        {
+          "no": 41,
+          "title": "Go程序跟踪函数的执行时间"
+        },
+        {
+          "no": 42,
+          "title": "Go链式编程"
+        },
+        {
+          "no": 43,
+          "title": "结构体值接收者和指针接收者实现接口的区别"
+        }
+      ],
+      "readme_line": 79
+    },
+    {
+      "article": "第十六篇",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&mid=2247486178&idx=1&sn=42542503036027f2d59a8b4d0e0ef81e&chksm=97a3c70fa0d44e19415182b85579717790ddb7880376cb106e038f8c36896371649bc80f7a11#rd",
+      "code_dir": "code_16",
+      "declared_count": 3,
+      "difficulty": 1,
+      "tags": [
+        "slice",
+        "defer"
+      ],
+      "points": [
+        {
+          "no": 44,
+          "title": "切片的长度和容量"
+        },
+        {
+          "no": 45,
+          "title": "for循环中使用defer"
+        },
+        {
+          "no": 46,
+          "title": "Go语言TrimLeft函数"
+        }
+      ],
+      "readme_line": 80
+    },
+    {
+      "article": "第十七篇",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&mid=2247486758&idx=1&sn=e430a3f037aa926acfad8037d28434b2&chksm=97a3c0cba0d449dd6bd626a5707f32fe2a3f6e8652ccb2b8db49539389a7208da115c6b51571#rd",
+      "code_dir": "code_17",
+      "declared_count": 2,
+      "difficulty": 2,
+      "tags": [
+        "Cgo",
+        "定时任务"
+      ],
+      "points": [
+        {
+          "no": 47,
+          "title": "Go定时任务"
+        },
+        {
+          "no": 48,
+          "title": "Cgo简单使用"
+        }
+      ],
+      "readme_line": 81
+    },
+    {
+      "article": "第十八篇",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&mid=2247487042&idx=1&sn=4811102b28eae8c8c9c88ac2e86ba97d&chksm=97a3c3afa0d44ab96b57a435a49c473afb867b83d125c4662fe8f808548b0d3cc96eaf6e46eb#rd",
+      "code_dir": "code_18",
+      "declared_count": 3,
+      "difficulty": 1,
+      "tags": [
+        "fmt"
+      ],
+      "points": [
+        {
+          "no": 49,
+          "title": "使用下划线增加数字可读性"
+        },
+        {
+          "no": 50,
+          "title": "格式化方法中多次使用相同参数"
+        },
+        {
+          "no": 51,
+          "title": "数组的模糊计数"
+        }
+      ],
+      "readme_line": 82
+    },
+    {
+      "article": "第十九篇",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&mid=2247487204&idx=1&sn=7bf189222e5ccb10b89d7da50de10714&chksm=97a3c309a0d44a1fb1212ae0aadbf2288d0bdc475cfa25c9db65e4589b5fc8b208fdf60f0e02#rd",
+      "code_dir": "code_19",
+      "declared_count": 1,
+      "difficulty": 3,
+      "tags": [
+        "goto"
+      ],
+      "points": [
+        {
+          "no": 52,
+          "title": "goto语法和label的使用"
+        }
+      ],
+      "readme_line": 83
+    },
+    {
+      "article": "第二十篇",
+      "url": "https://mp.weixin.qq.com/s/X02cUHcv8MtBfMYWrmuoqw",
+      "code_dir": "code_20",
+      "declared_count": 3,
+      "difficulty": 2,
+      "tags": [
+        "slice",
+        "map",
+        "类型转换",
+        "字符串拼接"
+      ],
+      "points": [
+        {
+          "no": 53,
+          "title": "使用slice和map的内置函数"
+        },
+        {
+          "no": 54,
+          "title": "避免不必要的类型转换"
+        },
+        {
+          "no": 55,
+          "title": "优雅的字符串拼接方式"
+        }
+      ],
+      "readme_line": 84
+    },
+    {
+      "article": "第二十一篇",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&mid=2247487559&idx=1&sn=de4eab08828a71e7d0344b63759eaf21&chksm=97a3ddaaa0d454bcc2088faa1473be59d6d7ce57b9d27659b33f1b454d73cb9e3e4c795e7cad#rd",
+      "code_dir": "code_21",
+      "declared_count": 3,
+      "difficulty": 2,
+      "tags": [
+        "defer",
+        "channel"
+      ],
+      "points": [
+        {
+          "no": 56,
+          "title": "errors.Is方法与==两种方式进行error比较"
+        },
+        {
+          "no": 57,
+          "title": "带缓冲channel和无缓冲channel区别"
+        },
+        {
+          "no": 58,
+          "title": "defer func() 函数返回值"
+        }
+      ],
+      "readme_line": 85
+    },
+    {
+      "article": "第二十二篇",
+      "url": "https://mp.weixin.qq.com/s/aGMyTg7HAstfrG5O9h_xjA",
+      "code_dir": "code_22",
+      "declared_count": 3,
+      "difficulty": 1,
+      "tags": [
+        "变量类型"
+      ],
+      "points": [
+        {
+          "no": 59,
+          "title": "Go有符号类型和无符号类型"
+        },
+        {
+          "no": 60,
+          "title": "Go数组和切片"
+        },
+        {
+          "no": 61,
+          "title": "Go结构体类型比较"
+        }
+      ],
+      "readme_line": 86
+    },
+    {
+      "article": "第二十三篇",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&mid=2247487736&idx=1&sn=b183069cbca46cffcbdcfce7b8cc6565&chksm=97a3dd15a0d454036e9dad64c82e323c3d24d87eb0c57b75b62c862838ca57c615207c053500#rd",
+      "code_dir": "code_23",
+      "declared_count": 3,
+      "difficulty": 2,
+      "tags": [
+        "go module`"
+      ],
+      "points": [
+        {
+          "no": 62,
+          "title": "Go Module控制Go版本"
+        },
+        {
+          "no": 63,
+          "title": "int转string注意事项"
+        },
+        {
+          "no": 64,
+          "title": "Go项目查看mod依赖关系"
+        }
+      ],
+      "readme_line": 87
+    },
+    {
+      "article": "第二十四篇",
+      "url": "https://mp.weixin.qq.com/s/nUefNaAmi6bEAselB9QJmg",
+      "code_dir": "code_24",
+      "declared_count": 3,
+      "difficulty": 1,
+      "tags": [
+        "interface"
+      ],
+      "points": [
+        {
+          "no": 65,
+          "title": "go interface{}类型校验"
+        },
+        {
+          "no": 66,
+          "title": "go mod tidy验签失败"
+        }
+      ],
+      "readme_line": 88
+    },
+    {
+      "article": "第二十五篇",
+      "url": "https://mp.weixin.qq.com/s/noB16PTbMmykmQKda43FPA",
+      "code_dir": "code_25",
+      "declared_count": 2,
+      "difficulty": 2,
+      "tags": [
+        "Gin",
+        "slice",
+        "并发"
+      ],
+      "points": [
+        {
+          "no": 67,
+          "title": "使用atomic包实现无锁并发控制"
+        },
+        {
+          "no": 68,
+          "title": "Gin框架的中间件机制"
+        },
+        {
+          "no": 69,
+          "title": "搞懂nil切片和空切片"
+        }
+      ],
+      "readme_line": 89
+    },
+    {
+      "article": "第二十六篇",
+      "url": "https://mp.weixin.qq.com/s/7rA1nPan70Du3vQlEGrG8g",
+      "code_dir": "code_26",
+      "declared_count": 2,
+      "difficulty": 1,
+      "tags": [
+        "string",
+        "文件哈希值"
+      ],
+      "points": [
+        {
+          "no": 70,
+          "title": "string转[]byte是否会发生内存拷贝"
+        },
+        {
+          "no": 71,
+          "title": "Go程序获取文件的哈希值"
+        }
+      ],
+      "readme_line": 90
+    },
+    {
+      "article": "第二十七篇",
+      "url": "https://mp.weixin.qq.com/s/59i5_CmzVr19U32t2Ht2_Q",
+      "code_dir": "code_27",
+      "declared_count": 3,
+      "difficulty": 3,
+      "tags": [
+        "Scan函数",
+        "debug.Stack()",
+        "条件编译"
+      ],
+      "points": [
+        {
+          "no": 72,
+          "title": "Go语言中的Scan函数"
+        },
+        {
+          "no": 73,
+          "title": "debug.Stack()打印堆栈信息"
+        },
+        {
+          "no": 74,
+          "title": "Go条件编译"
+        }
+      ],
+      "readme_line": 91
+    },
+    {
+      "article": "第二十八篇",
+      "url": "https://mp.weixin.qq.com/s/9zdsKi44uHXZ0HPSuJW9Ww",
+      "code_dir": "code_28",
+      "declared_count": 2,
+      "difficulty": 3,
+      "tags": [
+        "函数调用栈",
+        "select{}"
+      ],
+      "points": [
+        {
+          "no": 75,
+          "title": "runtime.Caller(1)获取调用者信息"
+        },
+        {
+          "no": 76,
+          "title": "for循环 + select{}语法"
+        }
+      ],
+      "readme_line": 92
+    },
+    {
+      "article": "第二十九篇",
+      "url": "https://mp.weixin.qq.com/s/cgjk4zxBeTLUbgL3n2yJqA",
+      "code_dir": "code_29",
+      "declared_count": 3,
+      "difficulty": 2,
+      "tags": [
+        "新版内置函数"
+      ],
+      "points": [
+        {
+          "no": 77,
+          "title": "可变类型比较"
+        },
+        {
+          "no": 78,
+          "title": "Slice 最大值与最小值"
+        },
+        {
+          "no": 79,
+          "title": "Map 转换为 Slice"
+        },
+        {
+          "no": 80,
+          "title": "Map 合并"
+        }
+      ],
+      "readme_line": 93
+    },
+    {
+      "article": "第三十篇",
+      "url": "https://mp.weixin.qq.com/s/gpDDtAd_1lXmCMpXMqgNyw",
+      "code_dir": "code_30",
+      "declared_count": 2,
+      "difficulty": 3,
+      "tags": [
+        "抽象语法树",
+        "slice"
+      ],
+      "points": [
+        {
+          "no": 81,
+          "title": "切片共享底层数组"
+        },
+        {
+          "no": 82,
+          "title": "获取Go函数的注释"
+        }
+      ],
+      "readme_line": 94
+    },
+    {
+      "article": "第三十一篇",
+      "url": "https://mp.weixin.qq.com/s/SaQcPRgtpXOzkCrLZDtF1g",
+      "code_dir": "code_31",
+      "declared_count": 2,
+      "difficulty": 3,
+      "tags": [
+        "内存对齐",
+        "空struct{}"
+      ],
+      "points": [
+        {
+          "no": 83,
+          "title": "Go struct内存对齐"
+        },
+        {
+          "no": 84,
+          "title": "使用空结构体(struct{})节省内存"
+        }
+      ],
+      "readme_line": 95
+    },
+    {
+      "article": "第三十二篇",
+      "url": "https://mp.weixin.qq.com/s/ntn-m66mOODPUFnq9LRoiQ",
+      "code_dir": "code_32",
+      "declared_count": 2,
+      "difficulty": 3,
+      "tags": [
+        "map"
+      ],
+      "points": [
+        {
+          "no": 85,
+          "title": "sync.Map的原理和使用方式"
+        },
+        {
+          "no": 86,
+          "title": "实现有序的Map"
+        }
+      ],
+      "readme_line": 96
+    },
+    {
+      "article": "第三十三篇",
+      "url": "https://mp.weixin.qq.com/s/4pDo0jomeF6GQPOx238EBA",
+      "code_dir": "code_33",
+      "declared_count": 4,
+      "difficulty": 3,
+      "tags": [
+        "Validator",
+        "sync.Pool",
+        "sync.WaitGroup",
+        "nil的语义陷阱"
+      ],
+      "points": [
+        {
+          "no": 87,
+          "title": "Validator自定义校验规则"
+        },
+        {
+          "no": 88,
+          "title": "sync.Pool优化对象复用"
+        },
+        {
+          "no": 89,
+          "title": "sync.WaitGroup的正确使用"
+        },
+        {
+          "no": 90,
+          "title": "nil的语义陷阱"
+        }
+      ],
+      "readme_line": 97
+    },
+    {
+      "article": "第三十四篇",
+      "url": "https://mp.weixin.qq.com/s/M_DXP-nwvekq-0mxo2G-yA",
+      "code_dir": "code_34",
+      "declared_count": 2,
+      "difficulty": 3,
+      "tags": [
+        "sync.Mutex",
+        "锁复制",
+        "堆栈",
+        "goroutine"
+      ],
+      "points": [
+        {
+          "no": 91,
+          "title": "sync.Mutex锁复制导致的异常"
+        },
+        {
+          "no": 92,
+          "title": "Go堆栈机制下容易导致的并发问题"
+        }
+      ],
+      "readme_line": 98
+    },
+    {
+      "article": "第三十五篇",
+      "url": "https://mp.weixin.qq.com/s/6RABbLbpgwHq6gRIiI3Xxw",
+      "code_dir": "code_35",
+      "declared_count": 2,
+      "difficulty": 3,
+      "tags": [
+        "循环依赖",
+        "堆栈",
+        "goroutine",
+        "panic"
+      ],
+      "points": [
+        {
+          "no": 93,
+          "title": "循环依赖导致栈溢出"
+        },
+        {
+          "no": 94,
+          "title": "无法捕获子协程的panic"
+        }
+      ],
+      "readme_line": 99
+    },
+    {
+      "article": "第三十六篇",
+      "url": "https://mp.weixin.qq.com/s/iDmztgNcQGbBKDRhqN90hA",
+      "code_dir": "code_36",
+      "declared_count": 3,
+      "difficulty": 2,
+      "tags": [
+        "gops工具",
+        "变量交换",
+        "编译"
+      ],
+      "points": [
+        {
+          "no": 95,
+          "title": "使用gops获取正在运行的Go进程"
+        },
+        {
+          "no": 96,
+          "title": "将静态文件编译到Go程序中"
+        },
+        {
+          "no": 97,
+          "title": "Go语言通过多重赋值实现变量值交换"
+        }
+      ],
+      "readme_line": 100
+    },
+    {
+      "article": "第三十七篇",
+      "url": "https://mp.weixin.qq.com/s/EA7wUi65WjUMas75MocpjA",
+      "code_dir": "code_37",
+      "declared_count": 3,
+      "difficulty": 2,
+      "tags": [
+        "序列化",
+        "字符串",
+        "代码块"
+      ],
+      "points": [
+        {
+          "no": 98,
+          "title": "Go结构体非导出字段不会被序列化"
+        },
+        {
+          "no": 99,
+          "title": "Go语言的字符串是不可变"
+        },
+        {
+          "no": 100,
+          "title": "代码块{}的作用范围"
+        }
+      ],
+      "readme_line": 101
+    },
+    {
+      "article": "第三十八篇",
+      "url": "https://mp.weixin.qq.com/s/h_wqQn-fbrlAkGEomI_VCA",
+      "code_dir": "code_38",
+      "declared_count": 2,
+      "difficulty": 2,
+      "tags": [
+        "make",
+        "new",
+        "string",
+        "byte"
+      ],
+      "points": [
+        {
+          "no": 101,
+          "title": "new和make的区别"
+        },
+        {
+          "no": 102,
+          "title": "Go语言的string和byte"
+        }
+      ],
+      "readme_line": 108
+    },
+    {
+      "article": "第三十九篇",
+      "url": "https://mp.weixin.qq.com/s/dMmARoyPQCiZLzqnLHSseA",
+      "code_dir": "code_39",
+      "declared_count": 3,
+      "difficulty": 3,
+      "tags": [
+        "context",
+        "slice",
+        "cas"
+      ],
+      "points": [
+        {
+          "no": 103,
+          "title": "context的超时控制是如何实现的？"
+        },
+        {
+          "no": 104,
+          "title": "slice不是并发安全的"
+        },
+        {
+          "no": 105,
+          "title": "Go语言中的CAS"
+        }
+      ],
+      "readme_line": 109
+    },
+    {
+      "article": "第四十篇",
+      "url": "https://mp.weixin.qq.com/s/lNdgFov23DrG5J-82sE71Q",
+      "code_dir": "code_40",
+      "declared_count": 2,
+      "difficulty": 2,
+      "tags": [
+        "子协程",
+        "map"
+      ],
+      "points": [
+        {
+          "no": 106,
+          "title": "子协程panic的后果与解决方案"
+        },
+        {
+          "no": 107,
+          "title": "Go语言中map解决哈希冲突的机制"
+        }
+      ],
+      "readme_line": 110
+    },
+    {
+      "article": "第四十一篇",
+      "url": "https://mp.weixin.qq.com/s/0WiTpXaOkkPNlpMcn3hxFQ",
+      "code_dir": "code_41",
+      "declared_count": 2,
+      "difficulty": 3,
+      "tags": [
+        "空值",
+        "flag"
+      ],
+      "points": [
+        {
+          "no": 108,
+          "title": "Go语言的空值"
+        },
+        {
+          "no": 109,
+          "title": "flag包使用过程中需要注意的问题"
+        }
+      ],
+      "readme_line": 111
+    },
+    {
+      "article": "第四十二篇",
+      "url": "https://mp.weixin.qq.com/s/Mms6laMLRWGaKgVqshfJoQ",
+      "code_dir": "code_42",
+      "declared_count": 3,
+      "difficulty": 3,
+      "tags": [
+        "加密",
+        "内存"
+      ],
+      "points": [
+        {
+          "no": 110,
+          "title": "Go语言进行sha256加密"
+        },
+        {
+          "no": 111,
+          "title": "JSON解析时int溢出问题"
+        },
+        {
+          "no": 112,
+          "title": "time.After的内存泄漏"
+        }
+      ],
+      "readme_line": 112
+    },
+    {
+      "article": "第四十三篇",
+      "url": "https://mp.weixin.qq.com/s/_n5Tgz7KHmixpwyngB7hew",
+      "code_dir": "code_43",
+      "declared_count": 3,
+      "difficulty": 3,
+      "tags": [
+        "select",
+        "defer",
+        "goroutine"
+      ],
+      "points": [
+        {
+          "no": 113,
+          "title": "select和for循环的死锁问题"
+        },
+        {
+          "no": 114,
+          "title": "defer改变函数返回值"
+        },
+        {
+          "no": 115,
+          "title": "如何优雅地停止 goroutine"
+        }
+      ],
+      "readme_line": 113
+    },
+    {
+      "article": "第四十四篇",
+      "url": "https://mp.weixin.qq.com/s/xPQT_uXb_piPY3vRZhtidw",
+      "code_dir": "code_44",
+      "declared_count": 5,
+      "difficulty": 3,
+      "tags": [
+        "channel"
+      ],
+      "points": [
+        {
+          "no": 116,
+          "title": "死锁问题：写入缓冲区满了，读取方无法读取"
+        },
+        {
+          "no": 117,
+          "title": "错误地不关闭 Channel，导致接收方无法判断何时停止"
+        },
+        {
+          "no": 118,
+          "title": "错误地在接收端关闭 Channel，导致 panic"
+        },
+        {
+          "no": 119,
+          "title": "读取已关闭的 Channel 时处理不当"
+        },
+        {
+          "no": 120,
+          "title": "向已关闭的 Channel 写入数据导致 panic"
+        }
+      ],
+      "readme_line": 114
+    }
+  ],
+  "issues": [
+    "第二十四篇: 表中「数量」标为 3，但实际列出 2 个知识点",
+    "第二十五篇: 表中「数量」标为 2，但实际列出 3 个知识点",
+    "第二十九篇: 表中「数量」标为 3，但实际列出 4 个知识点",
+    "第四十四篇: code_44 目录存在但没有 .go 文件（有编号无代码）",
+    "code_45: 目录存在（1 个 .go 文件：for_test.go）但未登记进 README 进度表"
+  ],
+  "stats": {
+    "articles": 44,
+    "knowledge_points": 120,
+    "max_number": 120,
+    "next_number": 121,
+    "declared_total": 120,
+    "code_dirs_registered": 44
+  }
+}

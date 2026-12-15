@@ -251,6 +251,29 @@ Total：120
 
 ---
 
+### 专栏配套工具
+
+本仓库除了文章和示例代码，还提供一套用于维护专栏本身的工具。它们以 `README.md` 的进度表为唯一编号事实源，因此不会和仓库内容脱节。
+
+| 目录 | 是什么 | 用途 |
+|---|---|---|
+| [`skills/go-tips/`](skills/) | 写作工作台（WorkBuddy Skill） | 选题查重、按既定结构成稿、草稿机械自检 |
+| [`experts/go-tips-curator/`](experts/) | 「Go 小技巧主编」专家包 | 带编辑口径的角色化封装，内嵌上述 skill |
+
+不需要任何 AI 环境也能用其中确定性的部分，只要 Python 3：
+
+```bash
+# 巡检：README 进度表 / code 目录 / 编号 三者是否一致
+python3 skills/go-tips/scripts/check_index.py --repo .
+
+# 检查一篇新草稿有没有编号冲突、篇号错位、结构缺失
+python3 skills/go-tips/scripts/check_article.py --draft 草稿.md --repo .
+```
+
+脚本默认只读，不会修改仓库里的任何文件。
+
+---
+
 ### 关注公众号获取最新更新
 
 ![image-20231112190005980](img/wechat.jpg)
