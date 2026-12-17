@@ -1,0 +1,42 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "theme": "custom (violet-black observatory, lime signal; reference style: Starfolio, hues changed)",
+  "axes": "dark/display-heavy/chromatic-lime",
+  "shape": "Orbit Index",
+  "hero": "title over a live canvas star chart, orbit rings right of the copy",
+  "nav": "notice strip over a solid bar",
+  "footer": "mast",
+  "imagery": "one canvas star chart drawn from the column numbers, the column QR on bone paper, no stock photographs",
+  "entry": "the 120-row index that narrows as you type, ruled like an ephemeris",
+  "fingerprint": "custom-2026-12-18-starfolio",
+  "sections": "hero with star chart, latest issue rows, filterable 120-row index, code panels with real output, Python column, projects, tools with check_index output, follow band with QR, mast footer",
+  "signature": "the 120-row index narrows as you type; the lime second line of the hero title is the one accent",
+  "job": "subscribe",
+  "prompt": "可以参考 https://starfolio.yantongxue.work/ 这个的风格，稍微炫酷一点，但是颜色不要一样",
+  "notes": "full redesign of the Ink editorial site into a dark violet-black atmospheric page: Tektur/Onest/JetBrains Mono self-hosted; ground oklch(13.5% 0.028 296), accent oklch(88% 0.19 124), level hues 125/350/295; sloplint 0 FAIL 0 WARN 0 WAIVED; old Epilogue/Plex Mono fonts and gopher-ink asset removed",
+  "photos": [],
+  "date": "2026-12-18"
+ },
+ {
+  "shape": "Index-First",
+  "theme": "Ink (deal 1/3, seed 100-120-42c6·bad56e41·2026-12-17·r0)",
+  "axes": "oklch(99.5% 0.003 100)/Epilogue/oklch(50% 0.095 188)",
+  "hero": "Corridor",
+  "nav": "banner over a retracting bar",
+  "footer": "mast",
+  "imagery": "the column own mark (gopher-ink) and one QR code, no stock photographs",
+  "entry": "the 120-row index that narrows as you type, a notice printed in plain black",
+  "fingerprint": "100-120-42c6·bad56e41·2026-12-17·r0",
+  "sections": "hero, latest issue as rows, index with filter, code panel with real output, python column, projects, tools, follow band with QR, mast footer",
+  "signature": "the 120-row index narrows as you type; a notice printed in plain black",
+  "job": "subscribe",
+  "prompt": "你能帮我把这个项目做一个官网吗",
+  "notes": "job subscribe field swapped for a WeChat QR call to action landing on #follow; no photo library used, the column mark and QR stand in for imagery",
+  "photos": [],
+  "date": "2026-12-17",
+  "mode": "build"
+ }
+]

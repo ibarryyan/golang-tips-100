@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>《Go小技巧&amp;易错点100例》专栏</title>
+<meta name="description" content="《Go小技巧&amp;易错点100例》已发布 44 篇、120 条知识点，多数都配了能跑的 Go 代码；另有一个 Python 专栏和几个 Go 小项目。">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#090612">
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./assets/wechat.jpg">
+<link rel="stylesheet" href="./site.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<div class="topbar" id="topbar">
+  <div class="topbar__banner">
+    <div class="container topbar__banner-in">
+      <p>已发布 44 篇，120 条知识点，下一篇从 121 开始编号</p>
+      <a href="#follow">关注公众号</a>
+    </div>
+  </div>
+  <nav class="topbar__bar" aria-label="主导航">
+    <div class="container topbar__bar-in">
+      <a class="mark" href="#main">Go 小技巧<span class="mark__n">100</span></a>
+      <ul class="topbar__links">
+        <li><a href="#index">索引</a></li>
+        <li><a href="#code">代码</a></li>
+        <li><a href="#python">Python</a></li>
+        <li><a href="#projects">项目</a></li>
+      </ul>
+    </div>
+  </nav>
+</div>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <canvas class="hero__sky" id="sky" aria-hidden="true"></canvas>
+    <div class="container hero__col">
+      <h1 id="hero-title">Go 小技巧与易错点<span class="hero__accent">100 例</span></h1>
+      <p class="lead">44 篇文章，120 条知识点，多数都配了能跑的 Go 代码。</p>
+      <div class="hero__act">
+        <a class="btn btn--primary" href="#follow">扫码关注公众号</a>
+        <a class="btn" href="https://github.com/ibarryyan/golang-tips-100" target="_blank" rel="noopener">在 GitHub 读源码</a>
+      </div>
+      <dl class="facts">
+        <div class="fact"><dt>Go 文章</dt><dd><span class="fact__n">44</span><span class="fact__u">篇</span></dd></div>
+        <div class="fact"><dt>知识点</dt><dd><span class="fact__n">120</span><span class="fact__u">条</span></dd></div>
+        <div class="fact"><dt>.go 文件</dt><dd><span class="fact__n">102</span><span class="fact__u">个</span></dd></div>
+        <div class="fact"><dt>Python 文章</dt><dd><span class="fact__n">29</span><span class="fact__u">篇</span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="sec latest" id="latest" aria-labelledby="latest-title">
+    <div class="container latest__grid">
+      <div class="head">
+        <h2 id="latest-title">最新一篇：Channel 的五个坑</h2>
+        <p class="lead">第四十四篇，编号 116 到 120，全是 Channel 用错会踩到的问题。</p>
+        <p class="more"><a href="https://mp.weixin.qq.com/s/xPQT_uXb_piPY3vRZhtidw" target="_blank" rel="noopener">读第四十四篇全文</a></p>
+      </div>
+      <ul class="rows rows--plain">
+        <li class="lrow"><span class="lrow__n">116</span><div class="lrow__main"><a href="https://mp.weixin.qq.com/s/xPQT_uXb_piPY3vRZhtidw" target="_blank" rel="noopener">死锁问题：写入缓冲区满了，读取方无法读取</a><p class="lrow__meta">第四十四篇，Channel，难点</p></div></li>
+        <li class="lrow"><span class="lrow__n">117</span><div class="lrow__main"><a href="https://mp.weixin.qq.com/s/xPQT_uXb_piPY3vRZhtidw" target="_blank" rel="noopener">错误地不关闭 Channel，导致接收方无法判断何时停止</a><p class="lrow__meta">第四十四篇，Channel，难点</p></div></li>
+        <li class="lrow"><span class="lrow__n">118</span><div class="lrow__main"><a href="https://mp.weixin.qq.com/s/xPQT_uXb_piPY3vRZhtidw" target="_blank" rel="noopener">错误地在接收端关闭 Channel，导致 panic</a><p class="lrow__meta">第四十四篇，Channel，难点</p></div></li>
+        <li class="lrow"><span class="lrow__n">119</span><div class="lrow__main"><a href="https://mp.weixin.qq.com/s/xPQT_uXb_piPY3vRZhtidw" target="_blank" rel="noopener">读取已关闭的 Channel 时处理不当</a><p class="lrow__meta">第四十四篇，Channel，难点</p></div></li>
+        <li class="lrow"><span class="lrow__n">120</span><div class="lrow__main"><a href="https://mp.weixin.qq.com/s/xPQT_uXb_piPY3vRZhtidw" target="_blank" rel="noopener">向已关闭的 Channel 写入数据导致 panic</a><p class="lrow__meta">第四十四篇，Channel，难点</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="index" aria-labelledby="index-title">
+    <div class="container">
+      <div class="head head--split">
+        <h2 id="index-title">120 条知识点，按编号排</h2>
+        <p class="lead">输入关键词，或者按难度筛。每条后面是所属篇目和代码目录。</p>
+      </div>
+      <div class="filter">
+        <div class="filter__field">
+          <label class="filter__label" for="q">搜索标题、关键词或编号</label>
+          <input id="q" type="search" placeholder="例如 slice、channel、120" autocomplete="off" spellcheck="false">
+        </div>
+        <div class="filter__chips" role="group" aria-label="按难度筛选">
+          <button class="chip" type="button" data-d="0" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-d="1" aria-pressed="false">入门</button>
+          <button class="chip" type="button" data-d="2" aria-pressed="false">进阶</button>
+          <button class="chip" type="button" data-d="3" aria-pressed="false">难点</button>
+        </div>
+        <p class="count" id="count" role="status" aria-live="polite">120 条</p>
+      </div>
+      <ol class="rows" id="index-rows">
+        <!-- INDEX:START -->
+        <li class="row" data-d="1" data-q="1 函数返回值屏蔽 context map 第一篇 code_01 入门"><span class="row__num">001</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/2suBNq6RFN1INarY5pTkpA" target="_blank" rel="noopener">函数返回值屏蔽</a></div><div class="row__info"><span class="row__meta">第一篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_01" target="_blank" rel="noopener" aria-label="code_01 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="2 context继承特性 context map 第一篇 code_01 入门"><span class="row__num">002</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/2suBNq6RFN1INarY5pTkpA" target="_blank" rel="noopener">context继承特性</a></div><div class="row__info"><span class="row__meta">第一篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_01" target="_blank" rel="noopener" aria-label="code_01 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="3 禁止main函数退出 context map 第一篇 code_01 入门"><span class="row__num">003</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/2suBNq6RFN1INarY5pTkpA" target="_blank" rel="noopener">禁止main函数退出</a></div><div class="row__info"><span class="row__meta">第一篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_01" target="_blank" rel="noopener" aria-label="code_01 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="4 map值的遍历次序函数 context map 第一篇 code_01 入门"><span class="row__num">004</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/2suBNq6RFN1INarY5pTkpA" target="_blank" rel="noopener">map值的遍历次序函数</a></div><div class="row__info"><span class="row__meta">第一篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_01" target="_blank" rel="noopener" aria-label="code_01 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="5 fallthrough关键字 变量声明 函数 包依赖 第二篇 code_02 难点"><span class="row__num">005</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485221&amp;idx=1&amp;sn=35ba81fd1b3d7d029e071c2f40cfb083&amp;chksm=97a3cac8a0d443dee4cf3615017f1ff970ad4a620db0d8a8393bc2df6c228e7361995d72fea4#rd" target="_blank" rel="noopener">fallthrough关键字</a></div><div class="row__info"><span class="row__meta">第二篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_02" target="_blank" rel="noopener" aria-label="code_02 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="6 简式变量声明仅能在函数内部使用 变量声明 函数 包依赖 第二篇 code_02 难点"><span class="row__num">006</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485221&amp;idx=1&amp;sn=35ba81fd1b3d7d029e071c2f40cfb083&amp;chksm=97a3cac8a0d443dee4cf3615017f1ff970ad4a620db0d8a8393bc2df6c228e7361995d72fea4#rd" target="_blank" rel="noopener">简式变量声明仅能在函数内部使用</a></div><div class="row__info"><span class="row__meta">第二篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_02" target="_blank" rel="noopener" aria-label="code_02 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="7 防止main函数提前退出 变量声明 函数 包依赖 第二篇 code_02 难点"><span class="row__num">007</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485221&amp;idx=1&amp;sn=35ba81fd1b3d7d029e071c2f40cfb083&amp;chksm=97a3cac8a0d443dee4cf3615017f1ff970ad4a620db0d8a8393bc2df6c228e7361995d72fea4#rd" target="_blank" rel="noopener">防止main函数提前退出</a></div><div class="row__info"><span class="row__meta">第二篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_02" target="_blank" rel="noopener" aria-label="code_02 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="8 包循环依赖错误fallthrough 变量声明 函数 包依赖 第二篇 code_02 难点"><span class="row__num">008</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485221&amp;idx=1&amp;sn=35ba81fd1b3d7d029e071c2f40cfb083&amp;chksm=97a3cac8a0d443dee4cf3615017f1ff970ad4a620db0d8a8393bc2df6c228e7361995d72fea4#rd" target="_blank" rel="noopener">包循环依赖错误fallthrough</a></div><div class="row__info"><span class="row__meta">第二篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_02" target="_blank" rel="noopener" aria-label="code_02 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="9 go项目中对依赖库版本的升级与降级 goroutine slice 第三篇 code_03 入门"><span class="row__num">009</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485371&amp;idx=1&amp;sn=c0d43c4d50cb3fd198c1617742beeaa1&amp;chksm=97a3ca56a0d44340e46742b2378e5c6ebcb32ce2edc0b8266a7356f92989c6cd2d5418e38db4#rd" target="_blank" rel="noopener">Go项目中对依赖库版本的升级与降级</a></div><div class="row__info"><span class="row__meta">第三篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_03" target="_blank" rel="noopener" aria-label="code_03 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="10 goroutine异常 goroutine slice 第三篇 code_03 入门"><span class="row__num">010</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485371&amp;idx=1&amp;sn=c0d43c4d50cb3fd198c1617742beeaa1&amp;chksm=97a3ca56a0d44340e46742b2378e5c6ebcb32ce2edc0b8266a7356f92989c6cd2d5418e38db4#rd" target="_blank" rel="noopener">goroutine异常</a></div><div class="row__info"><span class="row__meta">第三篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_03" target="_blank" rel="noopener" aria-label="code_03 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="11 go中slice作为参数是值传递 goroutine slice 第三篇 code_03 入门"><span class="row__num">011</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485371&amp;idx=1&amp;sn=c0d43c4d50cb3fd198c1617742beeaa1&amp;chksm=97a3ca56a0d44340e46742b2378e5c6ebcb32ce2edc0b8266a7356f92989c6cd2d5418e38db4#rd" target="_blank" rel="noopener">Go中slice作为参数是值传递</a></div><div class="row__info"><span class="row__meta">第三篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_03" target="_blank" rel="noopener" aria-label="code_03 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="12 go omitempty关键字 omitempty json iota 第四篇 code_04 入门"><span class="row__num">012</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/8irznbZxQ1tiDCyzsJJDUQ" target="_blank" rel="noopener">Go omitempty关键字</a></div><div class="row__info"><span class="row__meta">第四篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_04" target="_blank" rel="noopener" aria-label="code_04 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="13 json marshal需要注意的问题 omitempty json iota 第四篇 code_04 入门"><span class="row__num">013</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/8irznbZxQ1tiDCyzsJJDUQ" target="_blank" rel="noopener">JSON Marshal需要注意的问题</a></div><div class="row__info"><span class="row__meta">第四篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_04" target="_blank" rel="noopener" aria-label="code_04 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="14 go iota关键字 omitempty json iota 第四篇 code_04 入门"><span class="row__num">014</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/8irznbZxQ1tiDCyzsJJDUQ" target="_blank" rel="noopener">Go iota关键字</a></div><div class="row__info"><span class="row__meta">第四篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_04" target="_blank" rel="noopener" aria-label="code_04 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="15 goroutine控制并发数量的方式 goroutine http 断言 第五篇 code_05 进阶"><span class="row__num">015</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485391&amp;idx=1&amp;sn=034608e1cc1351436ff22cb0b5ebc45b&amp;chksm=97a3ca22a0d44334b2b1f82ea81411ff1335b352f7ad35f8179ff3f0a7cf17b2175af007b67f#rd" target="_blank" rel="noopener">goroutine控制并发数量的方式</a></div><div class="row__info"><span class="row__meta">第五篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_05" target="_blank" rel="noopener" aria-label="code_05 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="16 go发起http请求 goroutine http 断言 第五篇 code_05 进阶"><span class="row__num">016</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485391&amp;idx=1&amp;sn=034608e1cc1351436ff22cb0b5ebc45b&amp;chksm=97a3ca22a0d44334b2b1f82ea81411ff1335b352f7ad35f8179ff3f0a7cf17b2175af007b67f#rd" target="_blank" rel="noopener">Go发起HTTP请求</a></div><div class="row__info"><span class="row__meta">第五篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_05" target="_blank" rel="noopener" aria-label="code_05 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="17 断言 goroutine http 断言 第五篇 code_05 进阶"><span class="row__num">017</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485391&amp;idx=1&amp;sn=034608e1cc1351436ff22cb0b5ebc45b&amp;chksm=97a3ca22a0d44334b2b1f82ea81411ff1335b352f7ad35f8179ff3f0a7cf17b2175af007b67f#rd" target="_blank" rel="noopener">断言</a></div><div class="row__info"><span class="row__meta">第五篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_05" target="_blank" rel="noopener" aria-label="code_05 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="18 pprof查看运行时状态信息 pprof goruntine 第六篇 code_06 难点"><span class="row__num">018</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485413&amp;idx=1&amp;sn=c6520ac6911c598f86877c4155185f35&amp;chksm=97a3ca08a0d4431e4d1c0135cc9ee951213222c155847794338f74d5126a6278ac1659f716eb#rd" target="_blank" rel="noopener">pprof查看运行时状态信息</a></div><div class="row__info"><span class="row__meta">第六篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_06" target="_blank" rel="noopener" aria-label="code_06 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="19 goruntine使用后的销毁 pprof goruntine 第六篇 code_06 难点"><span class="row__num">019</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485413&amp;idx=1&amp;sn=c6520ac6911c598f86877c4155185f35&amp;chksm=97a3ca08a0d4431e4d1c0135cc9ee951213222c155847794338f74d5126a6278ac1659f716eb#rd" target="_blank" rel="noopener">goruntine使用后的销毁</a></div><div class="row__info"><span class="row__meta">第六篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_06" target="_blank" rel="noopener" aria-label="code_06 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="20 go日志输出到文件 日志 http 异常处理 第七篇 code_07 进阶"><span class="row__num">020</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485446&amp;idx=1&amp;sn=ac2669c690efc4373f81515160269e70&amp;chksm=97a3c5eba0d44cfdfd8238af5682220cfd979b4ae7fae10121ebe53c122a3b8d1abf7385168c#rd" target="_blank" rel="noopener">Go日志输出到文件</a></div><div class="row__info"><span class="row__meta">第七篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_07" target="_blank" rel="noopener" aria-label="code_07 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="21 recover方式的异常处理 日志 http 异常处理 第七篇 code_07 进阶"><span class="row__num">021</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485446&amp;idx=1&amp;sn=ac2669c690efc4373f81515160269e70&amp;chksm=97a3c5eba0d44cfdfd8238af5682220cfd979b4ae7fae10121ebe53c122a3b8d1abf7385168c#rd" target="_blank" rel="noopener">recover方式的异常处理</a></div><div class="row__info"><span class="row__meta">第七篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_07" target="_blank" rel="noopener" aria-label="code_07 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="22 go http请求重定向 日志 http 异常处理 第七篇 code_07 进阶"><span class="row__num">022</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485446&amp;idx=1&amp;sn=ac2669c690efc4373f81515160269e70&amp;chksm=97a3c5eba0d44cfdfd8238af5682220cfd979b4ae7fae10121ebe53c122a3b8d1abf7385168c#rd" target="_blank" rel="noopener">Go HTTP请求重定向</a></div><div class="row__info"><span class="row__meta">第七篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_07" target="_blank" rel="noopener" aria-label="code_07 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="23 优雅的关闭go程序 指针 channel 第八篇 code_08 进阶"><span class="row__num">023</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485558&amp;idx=1&amp;sn=b19a67e3a47d7098219d9aacdeb2e6ab&amp;chksm=97a3c59ba0d44c8d51e763d63d1469deab5d5ce511d19b5efaa4a576bce77e5d8326129b371e#rd" target="_blank" rel="noopener">优雅的关闭Go程序</a></div><div class="row__info"><span class="row__meta">第八篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_08" target="_blank" rel="noopener" aria-label="code_08 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="24 指针声明后未赋值前不能直接操作 指针 channel 第八篇 code_08 进阶"><span class="row__num">024</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485558&amp;idx=1&amp;sn=b19a67e3a47d7098219d9aacdeb2e6ab&amp;chksm=97a3c59ba0d44c8d51e763d63d1469deab5d5ce511d19b5efaa4a576bce77e5d8326129b371e#rd" target="_blank" rel="noopener">指针声明后未赋值前不能直接操作</a></div><div class="row__info"><span class="row__meta">第八篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_08" target="_blank" rel="noopener" aria-label="code_08 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="25 channel方式代替time.sleep 指针 channel 第八篇 code_08 进阶"><span class="row__num">025</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485558&amp;idx=1&amp;sn=b19a67e3a47d7098219d9aacdeb2e6ab&amp;chksm=97a3c59ba0d44c8d51e763d63d1469deab5d5ce511d19b5efaa4a576bce77e5d8326129b371e#rd" target="_blank" rel="noopener">channel方式代替time.Sleep</a></div><div class="row__info"><span class="row__meta">第八篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_08" target="_blank" rel="noopener" aria-label="code_08 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="26 遍历指针数组 [该问题在go1.22版本已修复] 指针 数组 第九篇 code_09 入门"><span class="row__num">026</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485574&amp;idx=1&amp;sn=66a307a7b05e9a6784613a1891ecb736&amp;chksm=97a3c56ba0d44c7d747ff0a28cd647f99aee835953b617c48448ba89da3a50a087c1edcea8c8#rd" target="_blank" rel="noopener">遍历指针数组 [该问题在Go1.22版本已修复]</a></div><div class="row__info"><span class="row__meta">第九篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_09" target="_blank" rel="noopener" aria-label="code_09 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="27 检查nil以提升程序安全性和健壮性 指针 数组 第九篇 code_09 入门"><span class="row__num">027</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485574&amp;idx=1&amp;sn=66a307a7b05e9a6784613a1891ecb736&amp;chksm=97a3c56ba0d44c7d747ff0a28cd647f99aee835953b617c48448ba89da3a50a087c1edcea8c8#rd" target="_blank" rel="noopener">检查nil以提升程序安全性和健壮性</a></div><div class="row__info"><span class="row__meta">第九篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_09" target="_blank" rel="noopener" aria-label="code_09 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="28 go string的长度 string go test slice 第十篇 code_10 入门"><span class="row__num">028</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485598&amp;idx=1&amp;sn=4eb0ad69d6031aa83a20f8d6d9c1b534&amp;chksm=97a3c573a0d44c656213ba1109dc34e4e4bb1f112055ffd7b048dc89a9454ccfc4bb4059d56b#rd" target="_blank" rel="noopener">Go string的长度</a></div><div class="row__info"><span class="row__meta">第十篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_10" target="_blank" rel="noopener" aria-label="code_10 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="29 go优雅的test方法 string go test slice 第十篇 code_10 入门"><span class="row__num">029</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485598&amp;idx=1&amp;sn=4eb0ad69d6031aa83a20f8d6d9c1b534&amp;chksm=97a3c573a0d44c656213ba1109dc34e4e4bb1f112055ffd7b048dc89a9454ccfc4bb4059d56b#rd" target="_blank" rel="noopener">Go优雅的Test方法</a></div><div class="row__info"><span class="row__meta">第十篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_10" target="_blank" rel="noopener" aria-label="code_10 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="30 slice的各种截取 string go test slice 第十篇 code_10 入门"><span class="row__num">030</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485598&amp;idx=1&amp;sn=4eb0ad69d6031aa83a20f8d6d9c1b534&amp;chksm=97a3c573a0d44c656213ba1109dc34e4e4bb1f112055ffd7b048dc89a9454ccfc4bb4059d56b#rd" target="_blank" rel="noopener">slice的各种截取</a></div><div class="row__info"><span class="row__meta">第十篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_10" target="_blank" rel="noopener" aria-label="code_10 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="31 go函数式编程 函数式编程 map slice 第十一篇 code_11 进阶"><span class="row__num">031</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485631&amp;idx=1&amp;sn=947fcd1308b469ab6a91ebba36e8dfc1&amp;chksm=97a3c552a0d44c44ce63df8a55402c55711e073682b428d209e21fe401a4fe4301f1b79fc9bc#rd" target="_blank" rel="noopener">Go函数式编程</a></div><div class="row__info"><span class="row__meta">第十一篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_11" target="_blank" rel="noopener" aria-label="code_11 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="32 不建议map使用指针类型作为key 函数式编程 map slice 第十一篇 code_11 进阶"><span class="row__num">032</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485631&amp;idx=1&amp;sn=947fcd1308b469ab6a91ebba36e8dfc1&amp;chksm=97a3c552a0d44c44ce63df8a55402c55711e073682b428d209e21fe401a4fe4301f1b79fc9bc#rd" target="_blank" rel="noopener">不建议map使用指针类型作为Key</a></div><div class="row__info"><span class="row__meta">第十一篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_11" target="_blank" rel="noopener" aria-label="code_11 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="33 直接使用值为nil的slice和map 函数式编程 map slice 第十一篇 code_11 进阶"><span class="row__num">033</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485631&amp;idx=1&amp;sn=947fcd1308b469ab6a91ebba36e8dfc1&amp;chksm=97a3c552a0d44c44ce63df8a55402c55711e073682b428d209e21fe401a4fe4301f1b79fc9bc#rd" target="_blank" rel="noopener">直接使用值为nil的slice和map</a></div><div class="row__info"><span class="row__meta">第十一篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_11" target="_blank" rel="noopener" aria-label="code_11 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="34 go库函数和protobuf函数在json序列化message类型结构体上的不同 http json序列化 第十二篇 code_12 入门"><span class="row__num">034</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485864&amp;idx=1&amp;sn=ed7b74e37eff86624d38ec018426e6e8&amp;chksm=97a3c445a0d44d532a8863cadc65d3c636974dc9c2eee76692ac189a36e52d5aa64abab68e27#rd" target="_blank" rel="noopener">Go库函数和Protobuf函数在JSON序列化Message类型结构体上的不同</a></div><div class="row__info"><span class="row__meta">第十二篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_12" target="_blank" rel="noopener" aria-label="code_12 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="35 go http全局异常处理器 http json序列化 第十二篇 code_12 入门"><span class="row__num">035</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247485864&amp;idx=1&amp;sn=ed7b74e37eff86624d38ec018426e6e8&amp;chksm=97a3c445a0d44d532a8863cadc65d3c636974dc9c2eee76692ac189a36e52d5aa64abab68e27#rd" target="_blank" rel="noopener">Go HTTP全局异常处理器</a></div><div class="row__info"><span class="row__meta">第十二篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_12" target="_blank" rel="noopener" aria-label="code_12 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="36 go http文件上传下载 http 第十三篇 code_13 入门"><span class="row__num">036</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247486035&amp;idx=1&amp;sn=fc5570fb9cd3726cbca24330135c3f90&amp;chksm=97a3c7bea0d44ea86884de45f9b08a0d3702d6a3b8f47db80200cdd000b623771233e1a7dda1#rd" target="_blank" rel="noopener">Go HTTP文件上传下载</a></div><div class="row__info"><span class="row__meta">第十三篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_13" target="_blank" rel="noopener" aria-label="code_13 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="37 go程序弹出浏览器 http 第十三篇 code_13 入门"><span class="row__num">037</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247486035&amp;idx=1&amp;sn=fc5570fb9cd3726cbca24330135c3f90&amp;chksm=97a3c7bea0d44ea86884de45f9b08a0d3702d6a3b8f47db80200cdd000b623771233e1a7dda1#rd" target="_blank" rel="noopener">Go程序弹出浏览器</a></div><div class="row__info"><span class="row__meta">第十三篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_13" target="_blank" rel="noopener" aria-label="code_13 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="38 init()函数的执行机制 init函数 并发 第十四篇 code_14 难点"><span class="row__num">038</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247486075&amp;idx=1&amp;sn=47ca00c91c513dfcbfeceb6712c87d6a&amp;chksm=97a3c796a0d44e80c1961cd90572e3c4a8b34db33b3022c873fcee3e73ddc4cdd8682e4b4f0f#rd" target="_blank" rel="noopener">init()函数的执行机制</a></div><div class="row__info"><span class="row__meta">第十四篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_14" target="_blank" rel="noopener" aria-label="code_14 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="39 sync.once同步原语 init函数 并发 第十四篇 code_14 难点"><span class="row__num">039</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247486075&amp;idx=1&amp;sn=47ca00c91c513dfcbfeceb6712c87d6a&amp;chksm=97a3c796a0d44e80c1961cd90572e3c4a8b34db33b3022c873fcee3e73ddc4cdd8682e4b4f0f#rd" target="_blank" rel="noopener">sync.Once同步原语</a></div><div class="row__info"><span class="row__meta">第十四篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_14" target="_blank" rel="noopener" aria-label="code_14 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="40 go进行保留小数的运算 init函数 并发 第十四篇 code_14 难点"><span class="row__num">040</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247486075&amp;idx=1&amp;sn=47ca00c91c513dfcbfeceb6712c87d6a&amp;chksm=97a3c796a0d44e80c1961cd90572e3c4a8b34db33b3022c873fcee3e73ddc4cdd8682e4b4f0f#rd" target="_blank" rel="noopener">Go进行保留小数的运算</a></div><div class="row__info"><span class="row__meta">第十四篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_14" target="_blank" rel="noopener" aria-label="code_14 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="41 go程序跟踪函数的执行时间 链式编程 第十五篇 code_15 进阶"><span class="row__num">041</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247486091&amp;idx=1&amp;sn=d54ef1b75d10e73a7a5d8e6c6462315b&amp;chksm=97a3c766a0d44e708d89b2e98b6c785fddad3f333711eace422f69e97dfda0025ef4420cff8d#rd" target="_blank" rel="noopener">Go程序跟踪函数的执行时间</a></div><div class="row__info"><span class="row__meta">第十五篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_15" target="_blank" rel="noopener" aria-label="code_15 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="42 go链式编程 链式编程 第十五篇 code_15 进阶"><span class="row__num">042</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247486091&amp;idx=1&amp;sn=d54ef1b75d10e73a7a5d8e6c6462315b&amp;chksm=97a3c766a0d44e708d89b2e98b6c785fddad3f333711eace422f69e97dfda0025ef4420cff8d#rd" target="_blank" rel="noopener">Go链式编程</a></div><div class="row__info"><span class="row__meta">第十五篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_15" target="_blank" rel="noopener" aria-label="code_15 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="43 结构体值接收者和指针接收者实现接口的区别 链式编程 第十五篇 code_15 进阶"><span class="row__num">043</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247486091&amp;idx=1&amp;sn=d54ef1b75d10e73a7a5d8e6c6462315b&amp;chksm=97a3c766a0d44e708d89b2e98b6c785fddad3f333711eace422f69e97dfda0025ef4420cff8d#rd" target="_blank" rel="noopener">结构体值接收者和指针接收者实现接口的区别</a></div><div class="row__info"><span class="row__meta">第十五篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_15" target="_blank" rel="noopener" aria-label="code_15 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="44 切片的长度和容量 slice defer 第十六篇 code_16 入门"><span class="row__num">044</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247486178&amp;idx=1&amp;sn=42542503036027f2d59a8b4d0e0ef81e&amp;chksm=97a3c70fa0d44e19415182b85579717790ddb7880376cb106e038f8c36896371649bc80f7a11#rd" target="_blank" rel="noopener">切片的长度和容量</a></div><div class="row__info"><span class="row__meta">第十六篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_16" target="_blank" rel="noopener" aria-label="code_16 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="45 for循环中使用defer slice defer 第十六篇 code_16 入门"><span class="row__num">045</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247486178&amp;idx=1&amp;sn=42542503036027f2d59a8b4d0e0ef81e&amp;chksm=97a3c70fa0d44e19415182b85579717790ddb7880376cb106e038f8c36896371649bc80f7a11#rd" target="_blank" rel="noopener">for循环中使用defer</a></div><div class="row__info"><span class="row__meta">第十六篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_16" target="_blank" rel="noopener" aria-label="code_16 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="46 go语言trimleft函数 slice defer 第十六篇 code_16 入门"><span class="row__num">046</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247486178&amp;idx=1&amp;sn=42542503036027f2d59a8b4d0e0ef81e&amp;chksm=97a3c70fa0d44e19415182b85579717790ddb7880376cb106e038f8c36896371649bc80f7a11#rd" target="_blank" rel="noopener">Go语言TrimLeft函数</a></div><div class="row__info"><span class="row__meta">第十六篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_16" target="_blank" rel="noopener" aria-label="code_16 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="47 go定时任务 cgo 定时任务 第十七篇 code_17 进阶"><span class="row__num">047</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247486758&amp;idx=1&amp;sn=e430a3f037aa926acfad8037d28434b2&amp;chksm=97a3c0cba0d449dd6bd626a5707f32fe2a3f6e8652ccb2b8db49539389a7208da115c6b51571#rd" target="_blank" rel="noopener">Go定时任务</a></div><div class="row__info"><span class="row__meta">第十七篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_17" target="_blank" rel="noopener" aria-label="code_17 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="48 cgo简单使用 cgo 定时任务 第十七篇 code_17 进阶"><span class="row__num">048</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247486758&amp;idx=1&amp;sn=e430a3f037aa926acfad8037d28434b2&amp;chksm=97a3c0cba0d449dd6bd626a5707f32fe2a3f6e8652ccb2b8db49539389a7208da115c6b51571#rd" target="_blank" rel="noopener">Cgo简单使用</a></div><div class="row__info"><span class="row__meta">第十七篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_17" target="_blank" rel="noopener" aria-label="code_17 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="49 使用下划线增加数字可读性 fmt 第十八篇 code_18 入门"><span class="row__num">049</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247487042&amp;idx=1&amp;sn=4811102b28eae8c8c9c88ac2e86ba97d&amp;chksm=97a3c3afa0d44ab96b57a435a49c473afb867b83d125c4662fe8f808548b0d3cc96eaf6e46eb#rd" target="_blank" rel="noopener">使用下划线增加数字可读性</a></div><div class="row__info"><span class="row__meta">第十八篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_18" target="_blank" rel="noopener" aria-label="code_18 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="50 格式化方法中多次使用相同参数 fmt 第十八篇 code_18 入门"><span class="row__num">050</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247487042&amp;idx=1&amp;sn=4811102b28eae8c8c9c88ac2e86ba97d&amp;chksm=97a3c3afa0d44ab96b57a435a49c473afb867b83d125c4662fe8f808548b0d3cc96eaf6e46eb#rd" target="_blank" rel="noopener">格式化方法中多次使用相同参数</a></div><div class="row__info"><span class="row__meta">第十八篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_18" target="_blank" rel="noopener" aria-label="code_18 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="51 数组的模糊计数 fmt 第十八篇 code_18 入门"><span class="row__num">051</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247487042&amp;idx=1&amp;sn=4811102b28eae8c8c9c88ac2e86ba97d&amp;chksm=97a3c3afa0d44ab96b57a435a49c473afb867b83d125c4662fe8f808548b0d3cc96eaf6e46eb#rd" target="_blank" rel="noopener">数组的模糊计数</a></div><div class="row__info"><span class="row__meta">第十八篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_18" target="_blank" rel="noopener" aria-label="code_18 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="52 goto语法和label的使用 goto 第十九篇 code_19 难点"><span class="row__num">052</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247487204&amp;idx=1&amp;sn=7bf189222e5ccb10b89d7da50de10714&amp;chksm=97a3c309a0d44a1fb1212ae0aadbf2288d0bdc475cfa25c9db65e4589b5fc8b208fdf60f0e02#rd" target="_blank" rel="noopener">goto语法和label的使用</a></div><div class="row__info"><span class="row__meta">第十九篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_19" target="_blank" rel="noopener" aria-label="code_19 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="53 使用slice和map的内置函数 slice map 类型转换 字符串拼接 第二十篇 code_20 进阶"><span class="row__num">053</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/X02cUHcv8MtBfMYWrmuoqw" target="_blank" rel="noopener">使用slice和map的内置函数</a></div><div class="row__info"><span class="row__meta">第二十篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_20" target="_blank" rel="noopener" aria-label="code_20 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="54 避免不必要的类型转换 slice map 类型转换 字符串拼接 第二十篇 code_20 进阶"><span class="row__num">054</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/X02cUHcv8MtBfMYWrmuoqw" target="_blank" rel="noopener">避免不必要的类型转换</a></div><div class="row__info"><span class="row__meta">第二十篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_20" target="_blank" rel="noopener" aria-label="code_20 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="55 优雅的字符串拼接方式 slice map 类型转换 字符串拼接 第二十篇 code_20 进阶"><span class="row__num">055</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/X02cUHcv8MtBfMYWrmuoqw" target="_blank" rel="noopener">优雅的字符串拼接方式</a></div><div class="row__info"><span class="row__meta">第二十篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_20" target="_blank" rel="noopener" aria-label="code_20 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="56 errors.is方法与==两种方式进行error比较 defer channel 第二十一篇 code_21 进阶"><span class="row__num">056</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247487559&amp;idx=1&amp;sn=de4eab08828a71e7d0344b63759eaf21&amp;chksm=97a3ddaaa0d454bcc2088faa1473be59d6d7ce57b9d27659b33f1b454d73cb9e3e4c795e7cad#rd" target="_blank" rel="noopener">errors.Is方法与==两种方式进行error比较</a></div><div class="row__info"><span class="row__meta">第二十一篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_21" target="_blank" rel="noopener" aria-label="code_21 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="57 带缓冲channel和无缓冲channel区别 defer channel 第二十一篇 code_21 进阶"><span class="row__num">057</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247487559&amp;idx=1&amp;sn=de4eab08828a71e7d0344b63759eaf21&amp;chksm=97a3ddaaa0d454bcc2088faa1473be59d6d7ce57b9d27659b33f1b454d73cb9e3e4c795e7cad#rd" target="_blank" rel="noopener">带缓冲channel和无缓冲channel区别</a></div><div class="row__info"><span class="row__meta">第二十一篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_21" target="_blank" rel="noopener" aria-label="code_21 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="58 defer func() 函数返回值 defer channel 第二十一篇 code_21 进阶"><span class="row__num">058</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247487559&amp;idx=1&amp;sn=de4eab08828a71e7d0344b63759eaf21&amp;chksm=97a3ddaaa0d454bcc2088faa1473be59d6d7ce57b9d27659b33f1b454d73cb9e3e4c795e7cad#rd" target="_blank" rel="noopener">defer func() 函数返回值</a></div><div class="row__info"><span class="row__meta">第二十一篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_21" target="_blank" rel="noopener" aria-label="code_21 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="59 go有符号类型和无符号类型 变量类型 第二十二篇 code_22 入门"><span class="row__num">059</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/aGMyTg7HAstfrG5O9h_xjA" target="_blank" rel="noopener">Go有符号类型和无符号类型</a></div><div class="row__info"><span class="row__meta">第二十二篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_22" target="_blank" rel="noopener" aria-label="code_22 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="60 go数组和切片 变量类型 第二十二篇 code_22 入门"><span class="row__num">060</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/aGMyTg7HAstfrG5O9h_xjA" target="_blank" rel="noopener">Go数组和切片</a></div><div class="row__info"><span class="row__meta">第二十二篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_22" target="_blank" rel="noopener" aria-label="code_22 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="61 go结构体类型比较 变量类型 第二十二篇 code_22 入门"><span class="row__num">061</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/aGMyTg7HAstfrG5O9h_xjA" target="_blank" rel="noopener">Go结构体类型比较</a></div><div class="row__info"><span class="row__meta">第二十二篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_22" target="_blank" rel="noopener" aria-label="code_22 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="62 go module控制go版本 go module` 第二十三篇 code_23 进阶"><span class="row__num">062</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247487736&amp;idx=1&amp;sn=b183069cbca46cffcbdcfce7b8cc6565&amp;chksm=97a3dd15a0d454036e9dad64c82e323c3d24d87eb0c57b75b62c862838ca57c615207c053500#rd" target="_blank" rel="noopener">Go Module控制Go版本</a></div><div class="row__info"><span class="row__meta">第二十三篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_23" target="_blank" rel="noopener" aria-label="code_23 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="63 int转string注意事项 go module` 第二十三篇 code_23 进阶"><span class="row__num">063</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247487736&amp;idx=1&amp;sn=b183069cbca46cffcbdcfce7b8cc6565&amp;chksm=97a3dd15a0d454036e9dad64c82e323c3d24d87eb0c57b75b62c862838ca57c615207c053500#rd" target="_blank" rel="noopener">int转string注意事项</a></div><div class="row__info"><span class="row__meta">第二十三篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_23" target="_blank" rel="noopener" aria-label="code_23 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="64 go项目查看mod依赖关系 go module` 第二十三篇 code_23 进阶"><span class="row__num">064</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s?__biz=MzIxNDc2ODc3MA==&amp;mid=2247487736&amp;idx=1&amp;sn=b183069cbca46cffcbdcfce7b8cc6565&amp;chksm=97a3dd15a0d454036e9dad64c82e323c3d24d87eb0c57b75b62c862838ca57c615207c053500#rd" target="_blank" rel="noopener">Go项目查看mod依赖关系</a></div><div class="row__info"><span class="row__meta">第二十三篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_23" target="_blank" rel="noopener" aria-label="code_23 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="65 go interface{}类型校验 interface 第二十四篇 code_24 入门"><span class="row__num">065</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/nUefNaAmi6bEAselB9QJmg" target="_blank" rel="noopener">go interface{}类型校验</a></div><div class="row__info"><span class="row__meta">第二十四篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_24" target="_blank" rel="noopener" aria-label="code_24 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="66 go mod tidy验签失败 interface 第二十四篇 code_24 入门"><span class="row__num">066</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/nUefNaAmi6bEAselB9QJmg" target="_blank" rel="noopener">go mod tidy验签失败</a></div><div class="row__info"><span class="row__meta">第二十四篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_24" target="_blank" rel="noopener" aria-label="code_24 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="67 使用atomic包实现无锁并发控制 gin slice 并发 第二十五篇 code_25 进阶"><span class="row__num">067</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/noB16PTbMmykmQKda43FPA" target="_blank" rel="noopener">使用atomic包实现无锁并发控制</a></div><div class="row__info"><span class="row__meta">第二十五篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_25" target="_blank" rel="noopener" aria-label="code_25 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="68 gin框架的中间件机制 gin slice 并发 第二十五篇 code_25 进阶"><span class="row__num">068</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/noB16PTbMmykmQKda43FPA" target="_blank" rel="noopener">Gin框架的中间件机制</a></div><div class="row__info"><span class="row__meta">第二十五篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_25" target="_blank" rel="noopener" aria-label="code_25 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="69 搞懂nil切片和空切片 gin slice 并发 第二十五篇 code_25 进阶"><span class="row__num">069</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/noB16PTbMmykmQKda43FPA" target="_blank" rel="noopener">搞懂nil切片和空切片</a></div><div class="row__info"><span class="row__meta">第二十五篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_25" target="_blank" rel="noopener" aria-label="code_25 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="70 string转[]byte是否会发生内存拷贝 string 文件哈希值 第二十六篇 code_26 入门"><span class="row__num">070</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/7rA1nPan70Du3vQlEGrG8g" target="_blank" rel="noopener">string转[]byte是否会发生内存拷贝</a></div><div class="row__info"><span class="row__meta">第二十六篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_26" target="_blank" rel="noopener" aria-label="code_26 目录">代码</a></div></li>
+        <li class="row" data-d="1" data-q="71 go程序获取文件的哈希值 string 文件哈希值 第二十六篇 code_26 入门"><span class="row__num">071</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/7rA1nPan70Du3vQlEGrG8g" target="_blank" rel="noopener">Go程序获取文件的哈希值</a></div><div class="row__info"><span class="row__meta">第二十六篇</span><span class="row__diff" data-level="1">入门</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_26" target="_blank" rel="noopener" aria-label="code_26 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="72 go语言中的scan函数 scan函数 debug.stack() 条件编译 第二十七篇 code_27 难点"><span class="row__num">072</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/59i5_CmzVr19U32t2Ht2_Q" target="_blank" rel="noopener">Go语言中的Scan函数</a></div><div class="row__info"><span class="row__meta">第二十七篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_27" target="_blank" rel="noopener" aria-label="code_27 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="73 debug.stack()打印堆栈信息 scan函数 debug.stack() 条件编译 第二十七篇 code_27 难点"><span class="row__num">073</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/59i5_CmzVr19U32t2Ht2_Q" target="_blank" rel="noopener">debug.Stack()打印堆栈信息</a></div><div class="row__info"><span class="row__meta">第二十七篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_27" target="_blank" rel="noopener" aria-label="code_27 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="74 go条件编译 scan函数 debug.stack() 条件编译 第二十七篇 code_27 难点"><span class="row__num">074</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/59i5_CmzVr19U32t2Ht2_Q" target="_blank" rel="noopener">Go条件编译</a></div><div class="row__info"><span class="row__meta">第二十七篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_27" target="_blank" rel="noopener" aria-label="code_27 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="75 runtime.caller(1)获取调用者信息 函数调用栈 select{} 第二十八篇 code_28 难点"><span class="row__num">075</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/9zdsKi44uHXZ0HPSuJW9Ww" target="_blank" rel="noopener">runtime.Caller(1)获取调用者信息</a></div><div class="row__info"><span class="row__meta">第二十八篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_28" target="_blank" rel="noopener" aria-label="code_28 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="76 for循环 + select{}语法 函数调用栈 select{} 第二十八篇 code_28 难点"><span class="row__num">076</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/9zdsKi44uHXZ0HPSuJW9Ww" target="_blank" rel="noopener">for循环 + select{}语法</a></div><div class="row__info"><span class="row__meta">第二十八篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_28" target="_blank" rel="noopener" aria-label="code_28 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="77 可变类型比较 新版内置函数 第二十九篇 code_29 进阶"><span class="row__num">077</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/cgjk4zxBeTLUbgL3n2yJqA" target="_blank" rel="noopener">可变类型比较</a></div><div class="row__info"><span class="row__meta">第二十九篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_29" target="_blank" rel="noopener" aria-label="code_29 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="78 slice 最大值与最小值 新版内置函数 第二十九篇 code_29 进阶"><span class="row__num">078</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/cgjk4zxBeTLUbgL3n2yJqA" target="_blank" rel="noopener">Slice 最大值与最小值</a></div><div class="row__info"><span class="row__meta">第二十九篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_29" target="_blank" rel="noopener" aria-label="code_29 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="79 map 转换为 slice 新版内置函数 第二十九篇 code_29 进阶"><span class="row__num">079</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/cgjk4zxBeTLUbgL3n2yJqA" target="_blank" rel="noopener">Map 转换为 Slice</a></div><div class="row__info"><span class="row__meta">第二十九篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_29" target="_blank" rel="noopener" aria-label="code_29 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="80 map 合并 新版内置函数 第二十九篇 code_29 进阶"><span class="row__num">080</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/cgjk4zxBeTLUbgL3n2yJqA" target="_blank" rel="noopener">Map 合并</a></div><div class="row__info"><span class="row__meta">第二十九篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_29" target="_blank" rel="noopener" aria-label="code_29 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="81 切片共享底层数组 抽象语法树 slice 第三十篇 code_30 难点"><span class="row__num">081</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/gpDDtAd_1lXmCMpXMqgNyw" target="_blank" rel="noopener">切片共享底层数组</a></div><div class="row__info"><span class="row__meta">第三十篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_30" target="_blank" rel="noopener" aria-label="code_30 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="82 获取go函数的注释 抽象语法树 slice 第三十篇 code_30 难点"><span class="row__num">082</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/gpDDtAd_1lXmCMpXMqgNyw" target="_blank" rel="noopener">获取Go函数的注释</a></div><div class="row__info"><span class="row__meta">第三十篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_30" target="_blank" rel="noopener" aria-label="code_30 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="83 go struct内存对齐 内存对齐 空struct{} 第三十一篇 code_31 难点"><span class="row__num">083</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/SaQcPRgtpXOzkCrLZDtF1g" target="_blank" rel="noopener">Go struct内存对齐</a></div><div class="row__info"><span class="row__meta">第三十一篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_31" target="_blank" rel="noopener" aria-label="code_31 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="84 使用空结构体(struct{})节省内存 内存对齐 空struct{} 第三十一篇 code_31 难点"><span class="row__num">084</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/SaQcPRgtpXOzkCrLZDtF1g" target="_blank" rel="noopener">使用空结构体(struct{})节省内存</a></div><div class="row__info"><span class="row__meta">第三十一篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_31" target="_blank" rel="noopener" aria-label="code_31 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="85 sync.map的原理和使用方式 map 第三十二篇 code_32 难点"><span class="row__num">085</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/ntn-m66mOODPUFnq9LRoiQ" target="_blank" rel="noopener">sync.Map的原理和使用方式</a></div><div class="row__info"><span class="row__meta">第三十二篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_32" target="_blank" rel="noopener" aria-label="code_32 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="86 实现有序的map map 第三十二篇 code_32 难点"><span class="row__num">086</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/ntn-m66mOODPUFnq9LRoiQ" target="_blank" rel="noopener">实现有序的Map</a></div><div class="row__info"><span class="row__meta">第三十二篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_32" target="_blank" rel="noopener" aria-label="code_32 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="87 validator自定义校验规则 validator sync.pool sync.waitgroup nil的语义陷阱 第三十三篇 code_33 难点"><span class="row__num">087</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/4pDo0jomeF6GQPOx238EBA" target="_blank" rel="noopener">Validator自定义校验规则</a></div><div class="row__info"><span class="row__meta">第三十三篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_33" target="_blank" rel="noopener" aria-label="code_33 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="88 sync.pool优化对象复用 validator sync.pool sync.waitgroup nil的语义陷阱 第三十三篇 code_33 难点"><span class="row__num">088</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/4pDo0jomeF6GQPOx238EBA" target="_blank" rel="noopener">sync.Pool优化对象复用</a></div><div class="row__info"><span class="row__meta">第三十三篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_33" target="_blank" rel="noopener" aria-label="code_33 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="89 sync.waitgroup的正确使用 validator sync.pool sync.waitgroup nil的语义陷阱 第三十三篇 code_33 难点"><span class="row__num">089</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/4pDo0jomeF6GQPOx238EBA" target="_blank" rel="noopener">sync.WaitGroup的正确使用</a></div><div class="row__info"><span class="row__meta">第三十三篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_33" target="_blank" rel="noopener" aria-label="code_33 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="90 nil的语义陷阱 validator sync.pool sync.waitgroup nil的语义陷阱 第三十三篇 code_33 难点"><span class="row__num">090</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/4pDo0jomeF6GQPOx238EBA" target="_blank" rel="noopener">nil的语义陷阱</a></div><div class="row__info"><span class="row__meta">第三十三篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_33" target="_blank" rel="noopener" aria-label="code_33 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="91 sync.mutex锁复制导致的异常 sync.mutex 锁复制 堆栈 goroutine 第三十四篇 code_34 难点"><span class="row__num">091</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/M_DXP-nwvekq-0mxo2G-yA" target="_blank" rel="noopener">sync.Mutex锁复制导致的异常</a></div><div class="row__info"><span class="row__meta">第三十四篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_34" target="_blank" rel="noopener" aria-label="code_34 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="92 go堆栈机制下容易导致的并发问题 sync.mutex 锁复制 堆栈 goroutine 第三十四篇 code_34 难点"><span class="row__num">092</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/M_DXP-nwvekq-0mxo2G-yA" target="_blank" rel="noopener">Go堆栈机制下容易导致的并发问题</a></div><div class="row__info"><span class="row__meta">第三十四篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_34" target="_blank" rel="noopener" aria-label="code_34 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="93 循环依赖导致栈溢出 循环依赖 堆栈 goroutine panic 第三十五篇 code_35 难点"><span class="row__num">093</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/6RABbLbpgwHq6gRIiI3Xxw" target="_blank" rel="noopener">循环依赖导致栈溢出</a></div><div class="row__info"><span class="row__meta">第三十五篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_35" target="_blank" rel="noopener" aria-label="code_35 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="94 无法捕获子协程的panic 循环依赖 堆栈 goroutine panic 第三十五篇 code_35 难点"><span class="row__num">094</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/6RABbLbpgwHq6gRIiI3Xxw" target="_blank" rel="noopener">无法捕获子协程的panic</a></div><div class="row__info"><span class="row__meta">第三十五篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_35" target="_blank" rel="noopener" aria-label="code_35 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="95 使用gops获取正在运行的go进程 gops工具 变量交换 编译 第三十六篇 code_36 进阶"><span class="row__num">095</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/iDmztgNcQGbBKDRhqN90hA" target="_blank" rel="noopener">使用gops获取正在运行的Go进程</a></div><div class="row__info"><span class="row__meta">第三十六篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_36" target="_blank" rel="noopener" aria-label="code_36 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="96 将静态文件编译到go程序中 gops工具 变量交换 编译 第三十六篇 code_36 进阶"><span class="row__num">096</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/iDmztgNcQGbBKDRhqN90hA" target="_blank" rel="noopener">将静态文件编译到Go程序中</a></div><div class="row__info"><span class="row__meta">第三十六篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_36" target="_blank" rel="noopener" aria-label="code_36 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="97 go语言通过多重赋值实现变量值交换 gops工具 变量交换 编译 第三十六篇 code_36 进阶"><span class="row__num">097</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/iDmztgNcQGbBKDRhqN90hA" target="_blank" rel="noopener">Go语言通过多重赋值实现变量值交换</a></div><div class="row__info"><span class="row__meta">第三十六篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_36" target="_blank" rel="noopener" aria-label="code_36 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="98 go结构体非导出字段不会被序列化 序列化 字符串 代码块 第三十七篇 code_37 进阶"><span class="row__num">098</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/EA7wUi65WjUMas75MocpjA" target="_blank" rel="noopener">Go结构体非导出字段不会被序列化</a></div><div class="row__info"><span class="row__meta">第三十七篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_37" target="_blank" rel="noopener" aria-label="code_37 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="99 go语言的字符串是不可变 序列化 字符串 代码块 第三十七篇 code_37 进阶"><span class="row__num">099</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/EA7wUi65WjUMas75MocpjA" target="_blank" rel="noopener">Go语言的字符串是不可变</a></div><div class="row__info"><span class="row__meta">第三十七篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_37" target="_blank" rel="noopener" aria-label="code_37 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="100 代码块{}的作用范围 序列化 字符串 代码块 第三十七篇 code_37 进阶"><span class="row__num">100</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/EA7wUi65WjUMas75MocpjA" target="_blank" rel="noopener">代码块{}的作用范围</a></div><div class="row__info"><span class="row__meta">第三十七篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_37" target="_blank" rel="noopener" aria-label="code_37 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="101 new和make的区别 make new string byte 第三十八篇 code_38 进阶"><span class="row__num">101</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/h_wqQn-fbrlAkGEomI_VCA" target="_blank" rel="noopener">new和make的区别</a></div><div class="row__info"><span class="row__meta">第三十八篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_38" target="_blank" rel="noopener" aria-label="code_38 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="102 go语言的string和byte make new string byte 第三十八篇 code_38 进阶"><span class="row__num">102</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/h_wqQn-fbrlAkGEomI_VCA" target="_blank" rel="noopener">Go语言的string和byte</a></div><div class="row__info"><span class="row__meta">第三十八篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_38" target="_blank" rel="noopener" aria-label="code_38 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="103 context的超时控制是如何实现的？ context slice cas 第三十九篇 code_39 难点"><span class="row__num">103</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/dMmARoyPQCiZLzqnLHSseA" target="_blank" rel="noopener">context的超时控制是如何实现的？</a></div><div class="row__info"><span class="row__meta">第三十九篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_39" target="_blank" rel="noopener" aria-label="code_39 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="104 slice不是并发安全的 context slice cas 第三十九篇 code_39 难点"><span class="row__num">104</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/dMmARoyPQCiZLzqnLHSseA" target="_blank" rel="noopener">slice不是并发安全的</a></div><div class="row__info"><span class="row__meta">第三十九篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_39" target="_blank" rel="noopener" aria-label="code_39 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="105 go语言中的cas context slice cas 第三十九篇 code_39 难点"><span class="row__num">105</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/dMmARoyPQCiZLzqnLHSseA" target="_blank" rel="noopener">Go语言中的CAS</a></div><div class="row__info"><span class="row__meta">第三十九篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_39" target="_blank" rel="noopener" aria-label="code_39 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="106 子协程panic的后果与解决方案 子协程 map 第四十篇 code_40 进阶"><span class="row__num">106</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/lNdgFov23DrG5J-82sE71Q" target="_blank" rel="noopener">子协程panic的后果与解决方案</a></div><div class="row__info"><span class="row__meta">第四十篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_40" target="_blank" rel="noopener" aria-label="code_40 目录">代码</a></div></li>
+        <li class="row" data-d="2" data-q="107 go语言中map解决哈希冲突的机制 子协程 map 第四十篇 code_40 进阶"><span class="row__num">107</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/lNdgFov23DrG5J-82sE71Q" target="_blank" rel="noopener">Go语言中map解决哈希冲突的机制</a></div><div class="row__info"><span class="row__meta">第四十篇</span><span class="row__diff" data-level="2">进阶</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_40" target="_blank" rel="noopener" aria-label="code_40 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="108 go语言的空值 空值 flag 第四十一篇 code_41 难点"><span class="row__num">108</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/0WiTpXaOkkPNlpMcn3hxFQ" target="_blank" rel="noopener">Go语言的空值</a></div><div class="row__info"><span class="row__meta">第四十一篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_41" target="_blank" rel="noopener" aria-label="code_41 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="109 flag包使用过程中需要注意的问题 空值 flag 第四十一篇 code_41 难点"><span class="row__num">109</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/0WiTpXaOkkPNlpMcn3hxFQ" target="_blank" rel="noopener">flag包使用过程中需要注意的问题</a></div><div class="row__info"><span class="row__meta">第四十一篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_41" target="_blank" rel="noopener" aria-label="code_41 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="110 go语言进行sha256加密 加密 内存 第四十二篇 code_42 难点"><span class="row__num">110</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/Mms6laMLRWGaKgVqshfJoQ" target="_blank" rel="noopener">Go语言进行sha256加密</a></div><div class="row__info"><span class="row__meta">第四十二篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_42" target="_blank" rel="noopener" aria-label="code_42 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="111 json解析时int溢出问题 加密 内存 第四十二篇 code_42 难点"><span class="row__num">111</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/Mms6laMLRWGaKgVqshfJoQ" target="_blank" rel="noopener">JSON解析时int溢出问题</a></div><div class="row__info"><span class="row__meta">第四十二篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_42" target="_blank" rel="noopener" aria-label="code_42 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="112 time.after的内存泄漏 加密 内存 第四十二篇 code_42 难点"><span class="row__num">112</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/Mms6laMLRWGaKgVqshfJoQ" target="_blank" rel="noopener">time.After的内存泄漏</a></div><div class="row__info"><span class="row__meta">第四十二篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_42" target="_blank" rel="noopener" aria-label="code_42 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="113 select和for循环的死锁问题 select defer goroutine 第四十三篇 code_43 难点"><span class="row__num">113</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/_n5Tgz7KHmixpwyngB7hew" target="_blank" rel="noopener">select和for循环的死锁问题</a></div><div class="row__info"><span class="row__meta">第四十三篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_43" target="_blank" rel="noopener" aria-label="code_43 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="114 defer改变函数返回值 select defer goroutine 第四十三篇 code_43 难点"><span class="row__num">114</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/_n5Tgz7KHmixpwyngB7hew" target="_blank" rel="noopener">defer改变函数返回值</a></div><div class="row__info"><span class="row__meta">第四十三篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_43" target="_blank" rel="noopener" aria-label="code_43 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="115 如何优雅地停止 goroutine select defer goroutine 第四十三篇 code_43 难点"><span class="row__num">115</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/_n5Tgz7KHmixpwyngB7hew" target="_blank" rel="noopener">如何优雅地停止 goroutine</a></div><div class="row__info"><span class="row__meta">第四十三篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_43" target="_blank" rel="noopener" aria-label="code_43 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="116 死锁问题：写入缓冲区满了，读取方无法读取 channel 第四十四篇 code_44 难点"><span class="row__num">116</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/xPQT_uXb_piPY3vRZhtidw" target="_blank" rel="noopener">死锁问题：写入缓冲区满了，读取方无法读取</a> <span class="tag tag--in">最新</span></div><div class="row__info"><span class="row__meta">第四十四篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_44" target="_blank" rel="noopener" aria-label="code_44 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="117 错误地不关闭 channel，导致接收方无法判断何时停止 channel 第四十四篇 code_44 难点"><span class="row__num">117</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/xPQT_uXb_piPY3vRZhtidw" target="_blank" rel="noopener">错误地不关闭 Channel，导致接收方无法判断何时停止</a> <span class="tag tag--in">最新</span></div><div class="row__info"><span class="row__meta">第四十四篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_44" target="_blank" rel="noopener" aria-label="code_44 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="118 错误地在接收端关闭 channel，导致 panic channel 第四十四篇 code_44 难点"><span class="row__num">118</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/xPQT_uXb_piPY3vRZhtidw" target="_blank" rel="noopener">错误地在接收端关闭 Channel，导致 panic</a> <span class="tag tag--in">最新</span></div><div class="row__info"><span class="row__meta">第四十四篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_44" target="_blank" rel="noopener" aria-label="code_44 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="119 读取已关闭的 channel 时处理不当 channel 第四十四篇 code_44 难点"><span class="row__num">119</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/xPQT_uXb_piPY3vRZhtidw" target="_blank" rel="noopener">读取已关闭的 Channel 时处理不当</a> <span class="tag tag--in">最新</span></div><div class="row__info"><span class="row__meta">第四十四篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_44" target="_blank" rel="noopener" aria-label="code_44 目录">代码</a></div></li>
+        <li class="row" data-d="3" data-q="120 向已关闭的 channel 写入数据导致 panic channel 第四十四篇 code_44 难点"><span class="row__num">120</span><div class="row__main"><a class="row__title" href="https://mp.weixin.qq.com/s/xPQT_uXb_piPY3vRZhtidw" target="_blank" rel="noopener">向已关闭的 Channel 写入数据导致 panic</a> <span class="tag tag--in">最新</span></div><div class="row__info"><span class="row__meta">第四十四篇</span><span class="row__diff" data-level="3">难点</span><a class="row__code" href="https://github.com/ibarryyan/golang-tips-100/tree/master/code/code_44" target="_blank" rel="noopener" aria-label="code_44 目录">代码</a></div></li>
+        <!-- INDEX:END -->
+      </ol>
+      <p class="empty" id="empty" hidden>没有匹配的条目，换个词试试。</p>
+    </div>
+  </section>
+
+  <section class="sec sec--band" id="code" aria-labelledby="code-title">
+    <div class="container">
+      <div class="head head--split">
+        <h2 id="code-title">结论旁边，是可运行的代码</h2>
+        <p class="lead">code/ 下 45 个目录，按篇目编号。下面这段输出是在本机跑出来的。</p>
+      </div>
+      <div class="code__grid">
+        <figure class="panel">
+          <figcaption>code/code_33/nil_test.go</figcaption>
+          <pre><code class="code">package code_33
+
+import (
+	"fmt"
+	"testing"
+)
+
+var (
+	p *int        // nil pointer
+	s []int       // nil slice
+	m map[int]int // nil map
+	f func()      // nil function
+	i interface{} // nil interface
+)
+
+func TestNil(t *testing.T) {
+	var p *int = nil
+	fmt.Println(p == nil) // true
+	fmt.Println(i == p)   // false!
+}</code></pre>
+        </figure>
+        <figure class="panel panel--out">
+          <figcaption>在仓库根目录运行</figcaption>
+          <p class="out__cmd">$ cd code &amp;&amp; go test ./code_33 -run TestNil -v -count=1</p>
+          <pre class="out">=== RUN   TestNil
+true
+false
+--- PASS: TestNil (0.00s)
+PASS
+ok  	code/code_33	0.723s</pre>
+          <p class="out__note">p == nil 是 true，i == p 却是 false：nil 指针赋给 interface{} 之后，接口本身并不为 nil。</p>
+        </figure>
+      </div>
+      <p class="more"><a href="https://github.com/ibarryyan/golang-tips-100/tree/master/code" target="_blank" rel="noopener">在 GitHub 看全部 code 目录</a></p>
+    </div>
+  </section>
+
+  <section class="sec" id="python" aria-labelledby="python-title">
+    <div class="container">
+      <div class="head head--split">
+        <h2 id="python-title">另有一个 Python 专栏</h2>
+        <p class="lead">《Python小技巧&amp;易错点100例》已发布 29 篇、108 条，分四个方向。</p>
+      </div>
+      <ul class="rows rows--plain">
+        <li class="prow"><span class="prow__name">基础知识</span><span class="prow__n">14 篇</span><span class="prow__k">54 条</span></li>
+        <li class="prow"><span class="prow__name">工程实践</span><span class="prow__n">8 篇</span><span class="prow__k">31 条</span></li>
+        <li class="prow"><span class="prow__name">AI 开发</span><span class="prow__n">3 篇</span><span class="prow__k">8 条</span></li>
+        <li class="prow"><span class="prow__name">优化与调试</span><span class="prow__n">4 篇</span><span class="prow__k">15 条</span></li>
+      </ul>
+      <p class="more"><a href="https://github.com/ibarryyan/golang-tips-100/blob/master/py-tips-100/README.md" target="_blank" rel="noopener">读 Python 专栏目录</a></p>
+    </div>
+  </section>
+
+  <section class="sec" id="projects" aria-labelledby="projects-title">
+    <div class="container">
+      <div class="head head--split">
+        <h2 id="projects-title">用 Go 写的几个小项目</h2>
+        <p class="lead">每个项目有一篇说明，代码放在 GitHub 上。</p>
+      </div>
+      <ul class="rows rows--plain">
+        <li class="proj"><span class="proj__name"><a href="https://github.com/ibarryyan/QR-code-go" target="_blank" rel="noopener">Go 二维码小游戏</a></span><span class="proj__tech">二维码生成</span><span class="proj__doc"><a href="https://github.com/ibarryyan/golang-tips-100/blob/master/project/qrcode-go.md" target="_blank" rel="noopener">说明</a></span></li>
+        <li class="proj"><span class="proj__name"><a href="https://github.com/ibarryyan/FTransferor" target="_blank" rel="noopener">文件传输工具</a></span><span class="proj__tech">TCP、哈希计算</span><span class="proj__doc"><a href="https://github.com/ibarryyan/golang-tips-100/blob/master/project/ftransferor.md" target="_blank" rel="noopener">说明</a></span></li>
+        <li class="proj"><span class="proj__name"><a href="https://github.com/ibarryyan/go-http-sdk-example" target="_blank" rel="noopener">SDK Demo</a></span><span class="proj__tech">SDK 设计、HTTP</span><span class="proj__doc"><a href="https://github.com/ibarryyan/golang-tips-100/blob/master/project/http-sdk.md" target="_blank" rel="noopener">说明</a></span></li>
+        <li class="proj"><span class="proj__name"><a href="https://github.com/ibarryyan/beego-requestid" target="_blank" rel="noopener">Beego RequestId 中间件</a></span><span class="proj__tech">Beego</span><span class="proj__doc"><a href="https://github.com/ibarryyan/golang-tips-100/blob/master/project/beego-request-id.md" target="_blank" rel="noopener">说明</a></span></li>
+        <li class="proj"><span class="proj__name"><a href="https://github.com/ibarryyan/github-oauth-demo" target="_blank" rel="noopener">Github OAuth Demo</a></span><span class="proj__tech">OAuth2.0</span><span class="proj__doc"><a href="https://github.com/ibarryyan/golang-tips-100/blob/master/project/oauth-demo.md" target="_blank" rel="noopener">说明</a></span></li>
+        <li class="proj"><span class="proj__name"><a href="https://github.com/ibarryyan/golang-tips-100/blob/master/project/prometheus.md" target="_blank" rel="noopener">Prometheus 指标类型</a></span><span class="proj__tech">Prometheus</span><span class="proj__doc"><a href="https://github.com/ibarryyan/golang-tips-100/blob/master/project/prometheus.md" target="_blank" rel="noopener">说明</a></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec sec--band" id="tools" aria-labelledby="tools-title">
+    <div class="container">
+      <div class="head head--split">
+        <h2 id="tools-title">维护专栏的工具也在仓库里</h2>
+        <p class="lead">选题查重、成稿、巡检都写成了脚本，编号只认 README 进度表。</p>
+      </div>
+      <ul class="rows rows--plain">
+        <li class="tool"><span class="tool__name">skills/go-tips/</span><span class="tool__kind">写作工作台，选题查重、成稿、草稿自检</span></li>
+        <li class="tool"><span class="tool__name">experts/go-tips-curator/</span><span class="tool__kind">带编辑口径的专家包，内嵌上面的 skill</span></li>
+        <li class="tool"><span class="tool__name">skills/go-tips/scripts/</span><span class="tool__kind">build_index.py、check_article.py、check_index.py</span></li>
+      </ul>
+      <figure class="panel cmd">
+        <figcaption>巡检 README 进度表、code 目录与编号是否一致</figcaption>
+        <pre><code class="code">$ python3 skills/go-tips/scripts/check_index.py --repo .
+已发布 44 篇，占用编号 1–120（120 条）
+下一篇可用编号：121
+README 声明 Total：120
+
+发现 5 处不一致</code></pre>
+      </figure>
+      <p class="out__note">这 5 处是三个「数量」列与 code 目录的出入，脚本只读，不会改动仓库。</p>
+    </div>
+  </section>
+
+  <section class="sec follow" id="follow" aria-labelledby="follow-title">
+    <div class="container follow__grid">
+      <div>
+        <h2 id="follow-title">关注公众号，读最新一篇</h2>
+        <p class="lead">专栏首发在公众号「扯编程的淡」，CSDN 同步更新，GitHub 上放着全部代码。</p>
+        <ul class="links">
+          <li><a href="https://mp.weixin.qq.com/mp/appmsgalbum?action=getalbum&amp;album_id=3180454570016030721" target="_blank" rel="noopener">微信公众号合集</a></li>
+          <li><a href="https://blog.csdn.net/mr_yanmingxin/category_12232577.html" target="_blank" rel="noopener">CSDN 专栏</a></li>
+          <li><a href="https://github.com/ibarryyan/golang-tips-100" target="_blank" rel="noopener">GitHub 仓库</a></li>
+          <li><a href="https://github.com/ibarryyan/golang-tips-100/issues/new" target="_blank" rel="noopener">提交 issue</a></li>
+        </ul>
+      </div>
+      <figure class="qr">
+        <img src="./assets/wechat.jpg" alt="公众号「扯编程的淡」二维码" width="264" height="264" loading="lazy">
+        <figcaption>扫码关注公众号「扯编程的淡」</figcaption>
+      </figure>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot" role="contentinfo">
+  <div class="container">
+    <p class="foot__mark">Go 小技巧与易错点<span>100 例</span></p>
+    <p class="foot__line">闫同学写于公众号「扯编程的淡」，文章与代码都在同一个仓库里。</p>
+    <ul class="foot__links">
+      <li><a href="https://github.com/ibarryyan/golang-tips-100" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://blog.csdn.net/mr_yanmingxin/category_12232577.html" target="_blank" rel="noopener">CSDN 专栏</a></li>
+      <li><a href="https://mp.weixin.qq.com/mp/appmsgalbum?action=getalbum&amp;album_id=3180454570016030721" target="_blank" rel="noopener">公众号合集</a></li>
+      <li><a href="https://github.com/ibarryyan/golang-tips-100/blob/master/py-tips-100/README.md" target="_blank" rel="noopener">Python 专栏</a></li>
+      <li><a href="https://github.com/ibarryyan/golang-tips-100/issues/new" target="_blank" rel="noopener">Issue</a></li>
+    </ul>
+    <p class="foot__legal">MIT License，版权归闫同学所有。致谢 JetBrains 提供的 IDE 支持。</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var topbar = document.getElementById('topbar');
+  if (topbar) {
+    var onScroll = function () {
+      topbar.classList.toggle('is-tight', window.scrollY > 40);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+
+  var q = document.getElementById('q');
+  var list = document.getElementById('index-rows');
+  if (q && list) {
+    var rows = Array.prototype.slice.call(list.querySelectorAll('.row'));
+    var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+    var count = document.getElementById('count');
+    var empty = document.getElementById('empty');
+    var level = 0;
+
+    var apply = function () {
+      var term = q.value.trim().toLowerCase();
+      var shown = 0;
+      for (var i = 0; i < rows.length; i++) {
+        var row = rows[i];
+        var ok = (!level || row.getAttribute('data-d') === String(level)) &&
+          (!term || row.getAttribute('data-q').indexOf(term) !== -1);
+        row.hidden = !ok;
+        if (ok) shown++;
+      }
+      count.textContent = shown + ' 条';
+      empty.hidden = shown !== 0;
+    };
+
+    q.addEventListener('input', apply);
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        level = Number(chip.getAttribute('data-d'));
+        chips.forEach(function (c) {
+          c.setAttribute('aria-pressed', String(c === chip));
+        });
+        apply();
+      });
+    });
+  }
+})();
+
+(function () {
+  var sky = document.getElementById('sky');
+  if (!sky || !sky.getContext) return;
+  var ctx = sky.getContext('2d');
+  if (!ctx) return;
+  var root = getComputedStyle(document.documentElement);
+  var token = function (name) { return root.getPropertyValue(name).trim(); };
+  var C = {
+    star: token('--color-star'), accent: token('--color-accent'), violet: token('--color-level-3'),
+    line: token('--color-rule-2'), paper2: token('--color-paper-2')
+  };
+  var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var w = 0, h = 0, dpr = 1, stars = [], raf = 0, running = false;
+  var seed = 20261218;
+  var rand = function () { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+  for (var i = 0; i < 220; i++) {
+    stars.push({ x: rand(), y: rand(), r: 0.4 + rand() * 1.3, a: 0.22 + rand() * 0.6, p: rand() * 6.283, s: 0.35 + rand() * 1.2, big: rand() > 0.9 });
+  }
+  function size() {
+    var rect = sky.getBoundingClientRect();
+    if (!rect.width || !rect.height) return false;
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    w = rect.width; h = rect.height;
+    sky.width = Math.round(w * dpr);
+    sky.height = Math.round(h * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    return true;
+  }
+  function dot(x, y, r, a, color) {
+    ctx.globalAlpha = a; ctx.fillStyle = color || C.star;
+    ctx.beginPath(); ctx.arc(x, y, r, 0, 6.2832); ctx.fill();
+  }
+  function glow(x, y, r, color, a) {
+    var g = ctx.createRadialGradient(x, y, 0, x, y, r);
+    g.addColorStop(0, color); g.addColorStop(1, 'transparent');
+    ctx.globalAlpha = a; ctx.fillStyle = g;
+    ctx.beginPath(); ctx.arc(x, y, r, 0, 6.2832); ctx.fill();
+  }
+  function draw(time) {
+    ctx.clearRect(0, 0, w, h);
+    var narrow = w < 640;
+    for (var i = 0; i < stars.length; i++) {
+      var s = stars[i];
+      var x = s.x * w, y = s.y * h;
+      var edge = narrow ? 1 : 0.3 + 0.7 * Math.min(1, Math.max(0, (s.x - 0.16) / 0.34));
+      var tw = reduce ? 1 : 0.7 + 0.3 * Math.sin(time * 0.001 * s.s + s.p);
+      if (s.big) glow(x, y, s.r * 7, C.accent, 0.16 * tw * edge);
+      dot(x, y, s.r, s.a * tw * edge);
+    }
+    if (narrow) { ctx.globalAlpha = 1; return; }
+    ctx.save();
+    ctx.strokeStyle = C.line; ctx.lineWidth = 1; ctx.globalAlpha = 0.2;
+    ctx.beginPath();
+    for (var gx = 48; gx < w; gx += 96) { ctx.moveTo(gx + 0.5, 0); ctx.lineTo(gx + 0.5, h); }
+    for (var gy = 48; gy < h; gy += 96) { ctx.moveTo(0, gy + 0.5); ctx.lineTo(w, gy + 0.5); }
+    ctx.stroke();
+    ctx.restore();
+    var cx = w * 0.73, cy = h * 0.5;
+    var R = Math.min(w, h) * 0.3;
+    var rings = [
+      { rx: R * 0.6, ry: R * 0.22, rot: -0.34, color: C.violet, a: 0.6, nodes: [0.5, 2.4] },
+      { rx: R * 0.92, ry: R * 0.36, rot: -0.34, color: C.accent, a: 0.5, nodes: [1.2, 3.5, 5.1] },
+      { rx: R * 1.26, ry: R * 0.5, rot: -0.34, color: C.star, a: 0.28, nodes: [2.7, 4.8] }
+    ];
+    glow(cx, cy, R * 1.05, C.accent, 0.13);
+    glow(cx, cy, R * 0.5, C.violet, 0.4);
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = C.paper2;
+    ctx.beginPath(); ctx.arc(cx, cy, R * 0.17, 0, 6.2832); ctx.fill();
+    ctx.globalAlpha = 0.85; ctx.strokeStyle = C.accent; ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.arc(cx, cy, R * 0.17, 0, 6.2832); ctx.stroke();
+    dot(cx, cy, R * 0.04, 1, C.accent);
+    for (var k = 0; k < rings.length; k++) {
+      var ring = rings[k];
+      ctx.save();
+      ctx.translate(cx, cy); ctx.rotate(ring.rot);
+      ctx.globalAlpha = ring.a; ctx.strokeStyle = ring.color; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.ellipse(0, 0, ring.rx, ring.ry, 0, 0, 6.2832); ctx.stroke();
+      ctx.restore();
+      for (var n = 0; n < ring.nodes.length; n++) {
+        var ang = ring.nodes[n] + (reduce ? 0 : time * 0.00005 * (k % 2 ? 1 : -1));
+        var px = Math.cos(ang) * ring.rx, py = Math.sin(ang) * ring.ry;
+        var nx = cx + px * Math.cos(ring.rot) - py * Math.sin(ring.rot);
+        var ny = cy + px * Math.sin(ring.rot) + py * Math.cos(ring.rot);
+        glow(nx, ny, 18, ring.color, 0.5);
+        dot(nx, ny, 3, 1, ring.color);
+      }
+    }
+    ctx.globalAlpha = 1;
+  }
+  function render() { if (size()) draw(reduce ? 0 : performance.now()); }
+  function loop(now) { if (!running) return; draw(now); raf = requestAnimationFrame(loop); }
+  function start() { if (running || reduce) return; running = true; raf = requestAnimationFrame(loop); }
+  function stop() { running = false; if (raf) cancelAnimationFrame(raf); raf = 0; }
+  render();
+  if ('ResizeObserver' in window) {
+    new ResizeObserver(function () { render(); }).observe(sky);
+  } else {
+    window.addEventListener('resize', render);
+  }
+  if (!reduce) {
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        if (entries[0].isIntersecting) start(); else stop();
+      }, { threshold: 0 }).observe(sky);
+    } else {
+      start();
+    }
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) stop(); else start();
+    });
+  }
+})();
+</script>
+</body>
+</html>

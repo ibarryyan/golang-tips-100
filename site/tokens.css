@@ -1,0 +1,51 @@
+@font-face {
+  font-family: "Tektur";
+  src: url("./assets/fonts/tektur.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Onest";
+  src: url("./assets/fonts/onest.woff2") format("woff2");
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("./assets/fonts/jetbrains-mono.woff2") format("woff2");
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-hero: clamp(2.6rem, 4.6vw, 4.4rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.0625rem, 0.3vw + 0.95rem, 1.25rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 140ms; --dur-short: 240ms; --dur-long: 480ms;
+  --color-error: oklch(70% 0.17 22); --color-success: oklch(82% 0.15 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 48px; --section-gap-s: 112px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --color-paper: oklch(13.5% 0.028 296); --color-paper-2: oklch(17.5% 0.032 296); --color-paper-3: oklch(22% 0.036 296);
+  --color-ink: oklch(96% 0.012 290); --color-ink-2: oklch(86% 0.025 290); --color-muted: oklch(71% 0.035 290);
+  --color-rule: oklch(28% 0.035 296); --color-rule-2: oklch(38% 0.04 294);
+  --color-accent: oklch(88% 0.19 124); --color-accent-ink: oklch(17% 0.04 296); --color-accent-strong: oklch(80% 0.19 124); --color-accent-press: oklch(72% 0.17 124); --color-accent-soft: oklch(22% 0.06 128); --color-accent-soft-ink: oklch(90% 0.17 124);
+  --color-focus: oklch(88% 0.19 124);
+  --color-level-1: oklch(86% 0.19 125); --color-level-2: oklch(82% 0.14 350); --color-level-3: oklch(78% 0.12 295);
+  --color-bone: oklch(97% 0.012 120); --color-bone-ink: oklch(19% 0.025 296); --color-bone-muted: oklch(42% 0.03 296);
+  --color-star: oklch(90% 0.02 290);
+  --bloom-lime: oklch(88% 0.19 124 / 0.075); --bloom-violet: oklch(52% 0.19 296 / 0.3);
+  --font-display: "Tektur", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Onest", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: "JetBrains Mono", ui-monospace, monospace;
+  --radius-card: 16px; --radius-sm: 10px; --radius-pill: 999px; --rule-hair: 1px;
+  --shadow-card: 0 24px 48px oklch(6% 0.02 296 / 0.55);
+  --tracking-display: -0.02em; --display-weight: 700;
+  --banner-h: 40px; --bar-h: 64px; --nav-h: 104px;
+}
