@@ -29,6 +29,7 @@
         <li><a href="#code">代码</a></li>
         <li><a href="#python">Python</a></li>
         <li><a href="#projects">项目</a></li>
+        <li><a href="#tools">工具</a></li>
       </ul>
     </div>
   </nav>
@@ -300,14 +301,39 @@ ok  	code/code_33	0.723s</pre>
   <section class="sec sec--band" id="tools" aria-labelledby="tools-title">
     <div class="container">
       <div class="head head--split">
-        <h2 id="tools-title">维护专栏的工具也在仓库里</h2>
-        <p class="lead">选题查重、成稿、巡检都写成了脚本，编号只认 README 进度表。</p>
+        <h2 id="tools-title">skill 与专家都在仓库里</h2>
+        <p class="lead">维护专栏的活不只靠自觉：把选题查重、成稿、巡检写成 skill，再包一层编辑口径做成专家。</p>
       </div>
-      <ul class="rows rows--plain">
-        <li class="tool"><span class="tool__name">skills/go-tips/</span><span class="tool__kind">写作工作台，选题查重、成稿、草稿自检</span></li>
-        <li class="tool"><span class="tool__name">experts/go-tips-curator/</span><span class="tool__kind">带编辑口径的专家包，内嵌上面的 skill</span></li>
-        <li class="tool"><span class="tool__name">skills/go-tips/scripts/</span><span class="tool__kind">build_index.py、check_article.py、check_index.py</span></li>
-      </ul>
+      <div class="kit">
+        <article class="kit__card" aria-labelledby="kit-skill-title">
+          <h3 class="kit__title" id="kit-skill-title">写作工作台，三种模式</h3>
+          <p class="kit__path">skills/go-tips/</p>
+          <p class="kit__body">把 README 进度表当编号事实源，把 code/ 目录当已实测样本。写新篇、查主题、审草稿，都从这份索引出发。</p>
+          <ol class="kit__list">
+            <li><span class="kit__n">01</span><span><strong>选题查重</strong>：在 120 条里检索主题，给出最接近的编号与差异点。</span></li>
+            <li><span class="kit__n">02</span><span><strong>按骨架成稿</strong>：从下一个可用编号起，错误示例、运行结果、正确写法一步不少。</span></li>
+            <li><span class="kit__n">03</span><span><strong>机械自检</strong>：编号冲突、篇号错位、结构缺失，交给脚本判。</span></li>
+          </ol>
+          <p class="kit__more"><a href="https://github.com/ibarryyan/golang-tips-100/tree/master/skills/go-tips" target="_blank" rel="noopener">读 skill 源码</a></p>
+        </article>
+        <article class="kit__card" aria-labelledby="kit-expert-title">
+          <div class="kit__who">
+            <img class="kit__avatar" src="./assets/expert.jpg" alt="「Go 小技巧主编」专家头像" width="96" height="96">
+            <div>
+              <h3 class="kit__title" id="kit-expert-title">Go 小技巧主编 · 老严</h3>
+              <p class="kit__role">专栏主编，内嵌上面那份 skill</p>
+            </div>
+          </div>
+          <p class="kit__path">experts/go-tips-curator/</p>
+          <p class="kit__body">同样的事，换成编辑来问：先回答能不能写，再给具体编号，重复就直接说重复。不虚构 benchmark，不做导流。</p>
+          <ul class="kit__asks">
+            <li>map 遍历无序这个点，专栏里写过没有？</li>
+            <li>按既定结构写下一篇，主题是 sync.Map 的误用。</li>
+            <li>巡检一遍 README、code 目录和编号。</li>
+          </ul>
+          <p class="kit__more"><a href="https://github.com/ibarryyan/golang-tips-100/tree/master/experts/go-tips-curator" target="_blank" rel="noopener">读专家包源码</a></p>
+        </article>
+      </div>
       <figure class="panel cmd">
         <figcaption>巡检 README 进度表、code 目录与编号是否一致</figcaption>
         <pre><code class="code">$ python3 skills/go-tips/scripts/check_index.py --repo .
